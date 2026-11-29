@@ -1,12 +1,42 @@
 [
  {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "published": "2026-11-28T20:45Z",
+  "age_hours": 14,
+  "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+  "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "published": "2026-11-28T17:46Z",
+  "age_hours": 17,
+  "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+  "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "published": "2026-11-28T14:00Z",
+  "age_hours": 21,
+  "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+ },
+ {
   "source": "Skolledaren",
   "cat": "skola",
   "lang": "sv",
   "title": "Tjänstefelsdomen tas upp i hovrätten",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/11/tjanstefelsdomen-tas-upp-i-hovratten/",
   "published": "2026-11-27T16:14Z",
-  "age_hours": 20,
+  "age_hours": 44,
   "summary": "Den uppmärksammade domen mot en rektor i Västerbotten som dömdes för tjänstefel kommer att prövas i hovrätten. Det beskedet kom på fredagen."
  },
  {
@@ -16,7 +46,7 @@
   "title": "Kulturens frihet och samverkan i fokus vid samtal om beredskap",
   "url": "https://www.regeringen.se/artiklar/2026/11/kulturens-frihet-och-samverkan-i-fokus-vid-samtal-om-beredskap/",
   "published": "2026-11-27T11:47Z",
-  "age_hours": 24,
+  "age_hours": 48,
   "summary": "Måndagen den 23 november arrangerades mötet Kultur & Beredskap på Kulturhuset i Stockholm, anordnat av Kulturhuset Stadsteatern och Handelshögskolan. Temat var betydelsen av en oberoende kultur och hur aktörer inom sektorn kan stärka varandra i arbetet med samhällets beredskap och motståndskraft. Vid mötet närvarade kulturminister Parisa Liljestrand och justitieminister Gunnar Strömmer."
  },
  {
@@ -26,7 +56,7 @@
   "title": "Remiss av betänkandet Verktyg för en mer likvärdig resursfördelning – förslag för gymnasieskolan och anpassade gymnasieskolan (SOU 2026:65)",
   "url": "https://www.regeringen.se/remisser/2026/11/remiss-av-betankandet-verktyg-for-en-mer-likvardig-resursfordelning--forslag-for-gymnasieskolan-och-anpassade-gymnasieskolan-sou-202665/",
   "published": "2026-11-27T10:18Z",
-  "age_hours": 25,
+  "age_hours": 50,
   "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat betänkandet Verktyg för en mer likvärdig resursfördelning – förslag för gymnasieskolan och anpassade gymnasieskolan (SOU 2026:65)"
  },
  {
@@ -36,7 +66,7 @@
   "title": "Kraftig ökning av polisanmälningar från rektorer i Västerbotten – efter domen",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/11/kraftig-okning-av-polisanmalningar-fran-rektorer-i-vasterbotten--efter-domen/",
   "published": "2026-11-27T10:18Z",
-  "age_hours": 25,
+  "age_hours": 50,
   "summary": "Över 270 polisanmälningar av elever som misstänks för brott har gjorts i Region Västerbotten sedan anmälningsskyldigheten infördes i fjol. Det visar en granskning som SR P4 Västerbotten gjort. Sveriges Skolledare efterlyser nu en tydlighet i hur lagens undantag ska tillämpas i det enskilda fallet."
  },
  {
@@ -46,7 +76,7 @@
   "title": "Why I still go to the door in January",
   "url": "https://www.eschoolnews.com/educational-leadership/2026/11/27/why-i-still-go-to-the-door-in-january/",
   "published": "2026-11-27T10:00Z",
-  "age_hours": 25,
+  "age_hours": 49,
   "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/11/school-attendance-absenteeism.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"When it comes to school attendance, it&#039;s critical that the family knows somebody at school noticed their child was absent\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" src"
  },
  {
@@ -56,7 +86,7 @@
   "title": "L och M om anmälningsskyldigheten: ”Lagstiftningen behövde förändras”",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/11/l-och-m-om-anmalningsskyldigheten-lagstiftningen-behovde-forandras/",
   "published": "2026-11-27T08:13Z",
-  "age_hours": 28,
+  "age_hours": 52,
   "summary": "Den nya skyldigheten för rektorer att polisanmäla misstänkt brottslighet på skolan började gälla 2025. Så här svarar Lotta Edholm (L) och Josefin Malmqvist (M) på rektorernas oro efter att en rektor dömdes för tjänstefel för att inte ha polisanmält."
  },
  {
@@ -66,7 +96,7 @@
   "title": "Skolverket om skyldigheten: Kan inte vara mer konkreta just nu",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/11/skolverket-om-skyldigheten-kan-inte-vara-mer-konkreta-just-nu/",
   "published": "2026-11-27T08:13Z",
-  "age_hours": 28,
+  "age_hours": 52,
   "summary": "Sedan den 1 juli 2025 är rektorer skyldiga att polisanmäla elever vid misstänkt brottslighet. Men den uppmärksammade tjänstefelsdomen mot en rektor i Västerbotten som inte anmälde en elev har väckt starka reaktioner och oro bland rektorer. Så här säger Skolverket om hur man ska tänka som rektor."
  },
  {
@@ -76,7 +106,7 @@
   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
   "url": "https://huggingface.co/blog/video-trainium3",
   "published": "2026-11-27T00:00Z",
-  "age_hours": 35,
+  "age_hours": 59,
   "summary": ""
  },
  {
@@ -86,7 +116,7 @@
   "title": "Medlem: Så fungerar försäkringen som säkrar din inkomst",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/11/medlem-sa-fungerar-forsakringen-som-sakrar-din-inkomst/",
   "published": "2026-11-26T23:37Z",
-  "age_hours": 36,
+  "age_hours": 60,
   "summary": "Vare sig du blir ofrivilligt arbetslös eller själv väljer att säga upp dig, ger Sveriges Skolledares inkomstförsäkring ett rejält tillskott utöver arbetslöshetskassan. – Ju mer du tjänar desto viktigare är det att ha en inkomstförsäkring, säger Tony Qvarfordt, produkt- och villkorsansvarig på Lärarförsäkringar."
  },
  {
@@ -96,7 +126,7 @@
   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
   "published": "2026-11-26T20:03Z",
-  "age_hours": 39,
+  "age_hours": 63,
   "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
  },
  {
@@ -106,7 +136,7 @@
   "title": "Can storybook characters teach children about perseverance?",
   "url": "https://theconversation.com/can-storybook-characters-teach-children-about-perseverance-294616",
   "published": "2026-11-26T16:52Z",
-  "age_hours": 42,
+  "age_hours": 66,
   "summary": "Reading storybooks that focus on perseverance and elaborating on related vocabulary can help children increase the effort they invest when presented with difficult tasks."
  },
  {
@@ -116,7 +146,7 @@
   "title": "Ontario high school teachers speak about AI in the classroom",
   "url": "https://theconversation.com/ontario-high-school-teachers-speak-about-ai-in-the-classroom-292552",
   "published": "2026-11-26T16:03Z",
-  "age_hours": 43,
+  "age_hours": 67,
   "summary": "Readiness for AI in society is a system responsibility in education. Many teachers are concerned it’s being left as a burden for individual teachers."
  },
  {
@@ -126,18 +156,8 @@
   "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
   "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
   "published": "2026-11-26T16:00Z",
-  "age_hours": 43,
+  "age_hours": 67,
   "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
- },
- {
-  "source": "Finnish National Agency for Education (EDUFI/OPH)",
-  "cat": "skola",
-  "lang": "en",
-  "title": "SIMHE services support the education and career paths of highly educated migrants",
-  "url": "https://www.oph.fi/en/news/2026/simhe-services-support-education-and-career-paths-highly-educated-migrants",
-  "published": "2026-11-26T12:49Z",
-  "age_hours": 48,
-  "summary": "SIMHE-verksamheten (Supporting Immigrants in Higher Education in Finland) främjar högutbildade invandrares tillgång till högre utbildning och det finländska arbetslivet. En central del av verksamheten är att stödja identifieringen och erkännandet av tidigare förvärvad kompetens."
  },
  {
   "source": "Hugging Face Blog",
@@ -146,177 +166,7 @@
   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
   "published": "2026-11-26T11:37Z",
-  "age_hours": 47,
+  "age_hours": 71,
   "summary": ""
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Nytt avtal ger bättre villkor för skolledare i privat sektor",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/11/nytt-avtal-ger-battre-villkor-for-skolledare-i-privat-sektor/",
-  "published": "2026-11-26T11:26Z",
-  "age_hours": 48,
-  "summary": "Två år till av pensionsinbetalningar och bättre ersättning vid arbetsskada. Det är några av de viktigaste förändringarna i en ny överenskommelse kring villkoren för privatanställda skolledare."
- },
- {
-  "source": "eSchool News",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "New report reveals shifting school communications priorities",
-  "url": "https://www.eschoolnews.com/educational-leadership/2026/11/26/new-report-reveals-shifting-school-communications-priorities/",
-  "published": "2026-11-26T10:07Z",
-  "age_hours": 49,
-  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/11/school-communications.jpg\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"School communications priorities mean schools are measuring success differently, where families still encounter barriers.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" srcset=\"https://www.eschoolnews.com/f"
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-  "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-  "published": "2026-11-26T05:05Z",
-  "age_hours": 54,
-  "summary": ""
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-  "url": "https://huggingface.co/blog/training-swarms",
-  "published": "2026-11-26T00:00Z",
-  "age_hours": 59,
-  "summary": ""
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-  "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-  "published": "2026-11-25T22:44Z",
-  "age_hours": 60,
-  "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-  "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-  "published": "2026-11-25T20:03Z",
-  "age_hours": 63,
-  "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-  "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-  "published": "2026-11-25T19:54Z",
-  "age_hours": 63,
-  "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-  "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-  "published": "2026-11-25T19:44Z",
-  "age_hours": 63,
-  "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development."
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Where scientists draw the line on AI agents",
-  "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-  "published": "2026-11-25T18:52Z",
-  "age_hours": 64,
-  "summary": ""
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-  "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-  "published": "2026-11-25T18:11Z",
-  "age_hours": 65,
-  "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-  "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-  "published": "2026-11-25T17:35Z",
-  "age_hours": 65,
-  "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-  "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-  "published": "2026-11-25T15:41Z",
-  "age_hours": 67,
-  "summary": "⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been selling exactly that. [&#8230;]"
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-  "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-  "published": "2026-11-25T14:10Z",
-  "age_hours": 69,
-  "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Debatt: Staten måste ta ansvar för sin egen politik när det gäller SFI",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/11/debatt-staten-maste-ta-ansvar-for-sin-egen-politik-nar-det-galler-sfi/",
-  "published": "2026-11-25T14:01Z",
-  "age_hours": 70,
-  "summary": "”Staten begränsar rätten till SFI till tre år. Samtidigt inför Skolverket nya kursplaner där den beräknade studieomfattningen för vissa elever är betydligt längre. Myndigheten medger själv att regelverken inte fullt ut går ihop. Vem förväntas då ta ansvar för konsekvenserna?”, skriver Thony Kankare."
- },
- {
-  "source": "EdTech Magazine K-12",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Self-Driving Networks Help Support Overwhelmed IT Departments",
-  "url": "https://edtechmagazine.com/k12/article/2026/11/self-driving-networks-help-support-overwhelmed-it-departments",
-  "published": "2026-11-25T13:40Z",
-  "age_hours": 64,
-  "summary": "Many school districts are adopting technology so quickly that IT teams can barely keep up. Increasingly, schools are turning to self-driving networks to help support overwhelmed tech teams and accomplish all their technology goals. Self-driving networks are intelligent systems that can self-monitor, spot performance issues and fix them automatically.&nbsp; For example, Newport News Public Schools "
- },
- {
-  "source": "The Conversation — Education",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Columbia is keeping its gates closed, raising the question of what universities owe their neighborhoods",
-  "url": "https://theconversation.com/columbia-is-keeping-its-gates-closed-raising-the-question-of-what-universities-owe-their-neighborhoods-297102",
-  "published": "2026-11-25T13:38Z",
-  "age_hours": 69,
-  "summary": "Conflicts between universities and their surrounding neighborhoods are far from new."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-  "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-  "published": "2026-11-25T13:00Z",
-  "age_hours": 70,
-  "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances."
  }
 ]
