@@ -1,12 +1,82 @@
 [
  {
+  "source": "Hugging Face Blog",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Edge AI in wonderland",
+  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "published": "2026-11-30T11:16Z",
+  "age_hours": 1,
+  "summary": ""
+ },
+ {
+  "source": "eSchool News",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "3 ways to bring career exploration into everyday STEAM lessons",
+  "url": "https://www.eschoolnews.com/steam/2026/11/30/3-ways-to-bring-career-exploration-into-everyday-steam-lessons/",
+  "published": "2026-11-30T10:00Z",
+  "age_hours": 2,
+  "summary": "<img width=\"500\" height=\"324\" src=\"https://www.eschoolnews.com/files/2026/11/steam.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"Here&#039;s why middle school is the perfect time to introduce students to unexpected career pathways in STEAM and beyond.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" />Ask a classroom of middle sch"
+ },
+ {
+  "source": "EdSurge",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "Schools Think They Do a Good Job Communicating With Families. Parents Disagree.",
+  "url": "https://www.edsurge.com/news/schools-think-they-do-a-good-job-communicating-with-families-parents-disagree",
+  "published": "2026-11-30T00:00Z",
+  "age_hours": 12,
+  "summary": "District leaders lean on social media and push notifications to reach families. A new study finds parents want something else: regular, two-way ..."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+  "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+  "published": "2026-11-29T21:54Z",
+  "age_hours": 14,
+  "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+  "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+  "published": "2026-11-29T21:29Z",
+  "age_hours": 15,
+  "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+  "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+  "published": "2026-11-29T15:36Z",
+  "age_hours": 20,
+  "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+ },
+ {
+  "source": "The Conversation — Canada Education",
+  "cat": "skola",
+  "lang": "en",
+  "title": "In the age of AI, choices in children’s educational software matter deeply",
+  "url": "https://theconversation.com/in-the-age-of-ai-choices-in-childrens-educational-software-matter-deeply-295428",
+  "published": "2026-11-29T14:15Z",
+  "age_hours": 22,
+  "summary": "Are apps marketed as educational for children really safe and developmentally appropriate?&nbsp; Three guidelines can help parents and educators decide."
+ },
+ {
   "source": "TechCrunch AI",
   "cat": "ai",
   "lang": "en",
   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
   "published": "2026-11-28T20:45Z",
-  "age_hours": 14,
+  "age_hours": 39,
   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
  },
  {
@@ -16,7 +86,7 @@
   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
   "published": "2026-11-28T17:46Z",
-  "age_hours": 17,
+  "age_hours": 42,
   "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
  },
  {
@@ -26,7 +96,7 @@
   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
   "published": "2026-11-28T14:00Z",
-  "age_hours": 21,
+  "age_hours": 46,
   "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
  },
  {
@@ -36,137 +106,7 @@
   "title": "Tjänstefelsdomen tas upp i hovrätten",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/11/tjanstefelsdomen-tas-upp-i-hovratten/",
   "published": "2026-11-27T16:14Z",
-  "age_hours": 44,
+  "age_hours": 69,
   "summary": "Den uppmärksammade domen mot en rektor i Västerbotten som dömdes för tjänstefel kommer att prövas i hovrätten. Det beskedet kom på fredagen."
- },
- {
-  "source": "Regeringen",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Kulturens frihet och samverkan i fokus vid samtal om beredskap",
-  "url": "https://www.regeringen.se/artiklar/2026/11/kulturens-frihet-och-samverkan-i-fokus-vid-samtal-om-beredskap/",
-  "published": "2026-11-27T11:47Z",
-  "age_hours": 48,
-  "summary": "Måndagen den 23 november arrangerades mötet Kultur & Beredskap på Kulturhuset i Stockholm, anordnat av Kulturhuset Stadsteatern och Handelshögskolan. Temat var betydelsen av en oberoende kultur och hur aktörer inom sektorn kan stärka varandra i arbetet med samhällets beredskap och motståndskraft. Vid mötet närvarade kulturminister Parisa Liljestrand och justitieminister Gunnar Strömmer."
- },
- {
-  "source": "Regeringen",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Remiss av betänkandet Verktyg för en mer likvärdig resursfördelning – förslag för gymnasieskolan och anpassade gymnasieskolan (SOU 2026:65)",
-  "url": "https://www.regeringen.se/remisser/2026/11/remiss-av-betankandet-verktyg-for-en-mer-likvardig-resursfordelning--forslag-for-gymnasieskolan-och-anpassade-gymnasieskolan-sou-202665/",
-  "published": "2026-11-27T10:18Z",
-  "age_hours": 50,
-  "summary": "Här kan du ta del av till vilka instanser som regeringen har remitterat betänkandet Verktyg för en mer likvärdig resursfördelning – förslag för gymnasieskolan och anpassade gymnasieskolan (SOU 2026:65)"
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Kraftig ökning av polisanmälningar från rektorer i Västerbotten – efter domen",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/11/kraftig-okning-av-polisanmalningar-fran-rektorer-i-vasterbotten--efter-domen/",
-  "published": "2026-11-27T10:18Z",
-  "age_hours": 50,
-  "summary": "Över 270 polisanmälningar av elever som misstänks för brott har gjorts i Region Västerbotten sedan anmälningsskyldigheten infördes i fjol. Det visar en granskning som SR P4 Västerbotten gjort. Sveriges Skolledare efterlyser nu en tydlighet i hur lagens undantag ska tillämpas i det enskilda fallet."
- },
- {
-  "source": "eSchool News",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Why I still go to the door in January",
-  "url": "https://www.eschoolnews.com/educational-leadership/2026/11/27/why-i-still-go-to-the-door-in-january/",
-  "published": "2026-11-27T10:00Z",
-  "age_hours": 49,
-  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/11/school-attendance-absenteeism.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"When it comes to school attendance, it&#039;s critical that the family knows somebody at school noticed their child was absent\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" src"
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "L och M om anmälningsskyldigheten: ”Lagstiftningen behövde förändras”",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/11/l-och-m-om-anmalningsskyldigheten-lagstiftningen-behovde-forandras/",
-  "published": "2026-11-27T08:13Z",
-  "age_hours": 52,
-  "summary": "Den nya skyldigheten för rektorer att polisanmäla misstänkt brottslighet på skolan började gälla 2025. Så här svarar Lotta Edholm (L) och Josefin Malmqvist (M) på rektorernas oro efter att en rektor dömdes för tjänstefel för att inte ha polisanmält."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Skolverket om skyldigheten: Kan inte vara mer konkreta just nu",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/11/skolverket-om-skyldigheten-kan-inte-vara-mer-konkreta-just-nu/",
-  "published": "2026-11-27T08:13Z",
-  "age_hours": 52,
-  "summary": "Sedan den 1 juli 2025 är rektorer skyldiga att polisanmäla elever vid misstänkt brottslighet. Men den uppmärksammade tjänstefelsdomen mot en rektor i Västerbotten som inte anmälde en elev har väckt starka reaktioner och oro bland rektorer. Så här säger Skolverket om hur man ska tänka som rektor."
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-  "url": "https://huggingface.co/blog/video-trainium3",
-  "published": "2026-11-27T00:00Z",
-  "age_hours": 59,
-  "summary": ""
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Medlem: Så fungerar försäkringen som säkrar din inkomst",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/11/medlem-sa-fungerar-forsakringen-som-sakrar-din-inkomst/",
-  "published": "2026-11-26T23:37Z",
-  "age_hours": 60,
-  "summary": "Vare sig du blir ofrivilligt arbetslös eller själv väljer att säga upp dig, ger Sveriges Skolledares inkomstförsäkring ett rejält tillskott utöver arbetslöshetskassan. – Ju mer du tjänar desto viktigare är det att ha en inkomstförsäkring, säger Tony Qvarfordt, produkt- och villkorsansvarig på Lärarförsäkringar."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-  "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-  "published": "2026-11-26T20:03Z",
-  "age_hours": 63,
-  "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
- },
- {
-  "source": "The Conversation — Canada Education",
-  "cat": "skola",
-  "lang": "en",
-  "title": "Can storybook characters teach children about perseverance?",
-  "url": "https://theconversation.com/can-storybook-characters-teach-children-about-perseverance-294616",
-  "published": "2026-11-26T16:52Z",
-  "age_hours": 66,
-  "summary": "Reading storybooks that focus on perseverance and elaborating on related vocabulary can help children increase the effort they invest when presented with difficult tasks."
- },
- {
-  "source": "The Conversation — Canada Education",
-  "cat": "skola",
-  "lang": "en",
-  "title": "Ontario high school teachers speak about AI in the classroom",
-  "url": "https://theconversation.com/ontario-high-school-teachers-speak-about-ai-in-the-classroom-292552",
-  "published": "2026-11-26T16:03Z",
-  "age_hours": 67,
-  "summary": "Readiness for AI in society is a system responsibility in education. Many teachers are concerned it’s being left as a burden for individual teachers."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-  "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-  "published": "2026-11-26T16:00Z",
-  "age_hours": 67,
-  "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-  "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-  "published": "2026-11-26T11:37Z",
-  "age_hours": 71,
-  "summary": ""
  }
 ]
