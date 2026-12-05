@@ -3,10 +3,110 @@
   "source": "TechCrunch AI",
   "cat": "ai",
   "lang": "en",
+  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+  "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "published": "2026-12-05T01:29Z",
+  "age_hours": 10,
+  "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+  "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "published": "2026-12-05T00:14Z",
+  "age_hours": 11,
+  "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+  "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+  "published": "2026-12-04T22:07Z",
+  "age_hours": 13,
+  "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+  "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  "published": "2026-12-04T21:02Z",
+  "age_hours": 14,
+  "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+  "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+  "published": "2026-12-04T18:52Z",
+  "age_hours": 16,
+  "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+ },
+ {
+  "source": "OpenAI News",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Expanding AI access for California’s public servants",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "published": "2026-12-04T16:00Z",
+  "age_hours": 19,
+  "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+ },
+ {
+  "source": "Hugging Face Blog",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "published": "2026-12-04T15:30Z",
+  "age_hours": 20,
+  "summary": ""
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "The biggest obstacle to runaway AI is paying for compute",
+  "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+  "published": "2026-12-04T13:00Z",
+  "age_hours": 22,
+  "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+ },
+ {
+  "source": "EdTech Magazine K-12",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "How Community Partnerships Help Classroom Technology Succeed",
+  "url": "https://edtechmagazine.com/k12/article/2026/12/how-community-partnerships-help-classroom-technology-succeed",
+  "published": "2026-12-04T12:08Z",
+  "age_hours": 18,
+  "summary": "Districts need to keep aging student devices running, and rising costs are making that increasingly problematic. “Laptops have become as essential to learning as pens, paper and textbooks once were,” says Jennifer Wadland, vice president of U.S. commercial sales at Acer America. But the AI-driven demand for processing and storage is busting K–12 budgets. “We’re talking about an increase of over 20"
+ },
+ {
+  "source": "eSchool News",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "Confronting fears about AI in the classroom",
+  "url": "https://www.eschoolnews.com/digital-learning/2026/12/04/confronting-fears-about-ai-in-the-classroom/",
+  "published": "2026-12-04T10:00Z",
+  "age_hours": 25,
+  "summary": "<img width=\"500\" height=\"316\" src=\"https://www.eschoolnews.com/files/2026/02/AI-in-the-classroom.jpeg\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"A new analysis shows AI in the classroom is most often used to promote reasoning, analysis, and evaluation rather than answer-getting.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" />eS"
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
   "published": "2026-12-04T00:35Z",
-  "age_hours": 3,
+  "age_hours": 34,
   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
  },
  {
@@ -16,7 +116,7 @@
   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
   "published": "2026-12-04T00:14Z",
-  "age_hours": 3,
+  "age_hours": 35,
   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
  },
  {
@@ -26,8 +126,18 @@
   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
   "url": "https://huggingface.co/blog/qwen4",
   "published": "2026-12-04T00:00Z",
-  "age_hours": 3,
+  "age_hours": 35,
   "summary": ""
+ },
+ {
+  "source": "OpenAI News",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "published": "2026-12-04T00:00Z",
+  "age_hours": 35,
+  "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
  },
  {
   "source": "TechCrunch AI",
@@ -36,7 +146,7 @@
   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
   "published": "2026-12-03T22:22Z",
-  "age_hours": 5,
+  "age_hours": 37,
   "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
  },
  {
@@ -46,7 +156,7 @@
   "title": "The most important indicator in AI hasn’t turned red yet",
   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
   "published": "2026-12-03T19:59Z",
-  "age_hours": 7,
+  "age_hours": 39,
   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
  },
  {
@@ -56,7 +166,7 @@
   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
   "published": "2026-12-03T19:52Z",
-  "age_hours": 8,
+  "age_hours": 39,
   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
  },
  {
@@ -66,7 +176,7 @@
   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
   "published": "2026-12-03T17:36Z",
-  "age_hours": 10,
+  "age_hours": 41,
   "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
  },
  {
@@ -76,7 +186,7 @@
   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
   "published": "2026-12-03T16:40Z",
-  "age_hours": 11,
+  "age_hours": 42,
   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
  },
  {
@@ -86,7 +196,7 @@
   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
   "published": "2026-12-03T16:27Z",
-  "age_hours": 11,
+  "age_hours": 43,
   "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million."
  },
  {
@@ -96,7 +206,7 @@
   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
   "url": "https://huggingface.co/blog/allenai/molmo3",
   "published": "2026-12-03T15:55Z",
-  "age_hours": 12,
+  "age_hours": 43,
   "summary": ""
  },
  {
@@ -106,7 +216,7 @@
   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
   "published": "2026-12-03T15:48Z",
-  "age_hours": 12,
+  "age_hours": 43,
   "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal."
  },
  {
@@ -116,7 +226,7 @@
   "title": "Dew’s new web browser is an Arc alternative with AI agents",
   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
   "published": "2026-12-03T15:17Z",
-  "age_hours": 12,
+  "age_hours": 44,
   "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
  },
  {
@@ -126,7 +236,7 @@
   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
   "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
   "published": "2026-12-03T14:20Z",
-  "age_hours": 13,
+  "age_hours": 45,
   "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
  },
  {
@@ -136,7 +246,7 @@
   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
   "url": "https://openai.com/business/customer-stories/intuit",
   "published": "2026-12-03T14:00Z",
-  "age_hours": 13,
+  "age_hours": 45,
   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
  },
  {
@@ -146,7 +256,7 @@
   "title": "Apple reveals the winners of the 2026 App Store Awards",
   "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
   "published": "2026-12-03T13:59Z",
-  "age_hours": 13,
+  "age_hours": 45,
   "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience."
  },
  {
@@ -156,7 +266,7 @@
   "title": "Many teachers use AI for lesson plans, which rarely suggest meaningful uses of technology for students",
   "url": "https://theconversation.com/many-teachers-use-ai-for-lesson-plans-which-rarely-suggest-meaningful-uses-of-technology-for-students-295229",
   "published": "2026-12-03T13:39Z",
-  "age_hours": 14,
+  "age_hours": 45,
   "summary": "As educators and parents question using AI for learning, research shows that what matters most is how teachers use AI."
  },
  {
@@ -166,7 +276,7 @@
   "title": "When Teachers and Students Work With AI, More Friction Is Better",
   "url": "https://edtechmagazine.com/k12/article/2026/12/when-teachers-and-students-work-ai-more-friction-better",
   "published": "2026-12-03T12:36Z",
-  "age_hours": 10,
+  "age_hours": 41,
   "summary": "When generative artificial intelligence was first discussed in my district (and we realized it wasn’t going away), we were told to just play around with it. So that’s what I did. I didn't use specific prompt formulas. Instead, I started talking to it like I was talking to a friend. I would brain dump, and sometimes that meant leaving typos and fragment sentences and then letting the AI figure out "
  },
  {
@@ -176,7 +286,7 @@
   "title": "How we measure alignment",
   "url": "https://openai.com/index/how-we-measure-alignment",
   "published": "2026-12-03T12:00Z",
-  "age_hours": 15,
+  "age_hours": 47,
   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
  },
  {
@@ -186,8 +296,8 @@
   "title": "How behavioral assessments and SEL can help schools fight chronic absenteeism",
   "url": "https://www.eschoolnews.com/educational-leadership/2026/12/03/how-behavioral-assessments-and-sel-can-help-schools-fight-chronic-absenteeism/",
   "published": "2026-12-03T10:00Z",
-  "age_hours": 17,
-  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/07/chronic-absenteeism-SEL.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"Districts need evidence-based SEL frameworks and tools to find and quell chronic absenteeism in the earliest stage possible.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"htt"
+  "age_hours": 49,
+  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/07/chronic-absenteeism-SEL.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"Districts need evidence-based SEL frameworks and tools to find and quell chronic absenteeism in the earliest stage possible.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" srcset=\"https://www.eschoolnews."
  },
  {
   "source": "OpenAI News",
@@ -196,18 +306,8 @@
   "title": "Pillsbury is rethinking access to its collective legal knowledge",
   "url": "https://openai.com/business/customer-stories/pillsbury",
   "published": "2026-12-03T08:00Z",
-  "age_hours": 19,
+  "age_hours": 51,
   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Rapport: Många elever saknar stöd kring AI",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/rapport-manga-elever-saknar-stod-kring-ai/",
-  "published": "2026-12-03T07:58Z",
-  "age_hours": 21,
-  "summary": "De flesta barn, 6 av 10, har inte fått hjälp, varken i skolan eller av någon annan, att studera på ett smartare sätt med hjälp av AI. Det visar Internetstiftelsens nya undersökning ”Barnen och internet 2026” . – Det är ett tydligt kompetensglapp, säger Emelie Gustafsson, AI-sakkunnig på Sveriges Skolledare."
  },
  {
   "source": "Hugging Face Blog",
@@ -216,7 +316,7 @@
   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
   "published": "2026-12-03T05:01Z",
-  "age_hours": 22,
+  "age_hours": 54,
   "summary": ""
  },
  {
@@ -226,7 +326,7 @@
   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
   "published": "2026-12-03T02:10Z",
-  "age_hours": 25,
+  "age_hours": 57,
   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
  },
  {
@@ -236,7 +336,7 @@
   "title": "Teaching in the Age of AI: Use It, Explain It, and Prepare Students for a World Transformed by It",
   "url": "https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it",
   "published": "2026-12-03T00:00Z",
-  "age_hours": 27,
+  "age_hours": 59,
   "summary": "K-12 AI approaches should be multifaceted and, most importantly, include preparing students for a world transformed by AI."
  },
  {
@@ -246,7 +346,7 @@
   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
   "published": "2026-12-02T20:46Z",
-  "age_hours": 31,
+  "age_hours": 62,
   "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
  },
  {
@@ -256,7 +356,7 @@
   "title": "The demand for frontier intelligence",
   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
   "published": "2026-12-02T20:00Z",
-  "age_hours": 31,
+  "age_hours": 63,
   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
  },
  {
@@ -266,7 +366,7 @@
   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
   "url": "https://openai.com/business/customer-stories/leave-a-nest",
   "published": "2026-12-02T20:00Z",
-  "age_hours": 31,
+  "age_hours": 63,
   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
  },
  {
@@ -276,7 +376,7 @@
   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
   "published": "2026-12-02T19:29Z",
-  "age_hours": 32,
+  "age_hours": 64,
   "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
  },
  {
@@ -286,38 +386,8 @@
   "title": "Beyond toy trends: 4 ways to give children the gift of curiosity and imagination",
   "url": "https://theconversation.com/beyond-toy-trends-4-ways-to-give-children-the-gift-of-curiosity-and-imagination-297735",
   "published": "2026-12-02T17:34Z",
-  "age_hours": 34,
+  "age_hours": 65,
   "summary": "Parents can draw inspiration from toy trends like mystery boxes while making environmentally responsible choices and creating meaningful opportunities for children."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-  "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-  "published": "2026-12-02T17:02Z",
-  "age_hours": 34,
-  "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-  "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-  "published": "2026-12-02T16:55Z",
-  "age_hours": 35,
-  "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-  "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-  "published": "2026-12-02T16:00Z",
-  "age_hours": 35,
-  "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
  },
  {
   "source": "Hugging Face Blog",
@@ -326,7 +396,7 @@
   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
   "published": "2026-12-02T15:06Z",
-  "age_hours": 36,
+  "age_hours": 68,
   "summary": ""
  },
  {
@@ -336,297 +406,7 @@
   "title": "Modernized School Communications Systems Require a Reliable Network",
   "url": "https://edtechmagazine.com/k12/article/2026/12/modernized-school-communications-systems-require-reliable-network",
   "published": "2026-12-02T14:51Z",
-  "age_hours": 32,
+  "age_hours": 63,
   "summary": "Key Takeaways Verify cabling supports PoE++, and plan for 10 to 15 year infrastructure lifecycle. Segment network traffic; isolate paging from student devices and testing loads. Establish backup communications for network outages during dismissal or emergencies."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-  "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-  "published": "2026-12-02T14:35Z",
-  "age_hours": 37,
-  "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "AWS is making Anthropic Claude available on-premises for the first time",
-  "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-  "published": "2026-12-02T14:00Z",
-  "age_hours": 37,
-  "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-  "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-  "published": "2026-12-02T13:01Z",
-  "age_hours": 38,
-  "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Joint statement on transition to post-quantum cryptography",
-  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-  "published": "2026-12-02T08:00Z",
-  "age_hours": 43,
-  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-  "published": "2026-12-02T01:05Z",
-  "age_hours": 50,
-  "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
- },
- {
-  "source": "Anthropic News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Joint statement on transition to post-quantum cryptography",
-  "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-  "published": "2026-12-02T00:00Z",
-  "age_hours": 51,
-  "summary": "Joint statement on transition to post-quantum cryptography"
- },
- {
-  "source": "EdSurge",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Why a Teacher in the Loop Isn’t Optional in the Classroom",
-  "url": "https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom",
-  "published": "2026-12-02T00:00Z",
-  "age_hours": 51,
-  "summary": "Guests on the latest “This Week with EdSurge” podcast say teachers need to be present to catch what artificial intelligence misses."
- },
- {
-  "source": "EdSurge",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Beyond the Game: How Two Early Childhood Teachers Made Classroom Tech Creative",
-  "url": "https://www.edsurge.com/news/beyond-the-game-how-two-early-childhood-teachers-made-classroom-tech-creative",
-  "published": "2026-12-02T00:00Z",
-  "age_hours": 51,
-  "summary": "Two early childhood teachers in ISTE’s innovation cohort traded passive apps for active projects — and found their own confidence growing along the way."
- },
- {
-  "source": "EdSurge",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Schools and Edtech Providers Must Work Together to Assess and Improve Student Learning",
-  "url": "https://www.edsurge.com/news/beyond-adoption-what-schools-and-edtech-partners-owe-students-and-parents",
-  "published": "2026-12-02T00:00Z",
-  "age_hours": 51,
-  "summary": "Attending an edtech forum filled with diverse perspectives inspired the author to build more meaningful edtech partnerships with providers, educators ..."
- },
- {
-  "source": "EdSurge",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Microsoft Pledges to Bake Safety Into Its AI for Schools. Some Observers Want More.",
-  "url": "https://www.edsurge.com/news/microsoft-pledges-to-bake-safety-into-its-ai-for-schools-some-observers-want-more",
-  "published": "2026-12-02T00:00Z",
-  "age_hours": 51,
-  "summary": "The tech giant’s safety and privacy commitments come amid nationwide efforts to ban AI in schools."
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Voice Code Bench joins the Open ASR Leaderboard",
-  "url": "https://huggingface.co/blog/voice-code-bench",
-  "published": "2026-12-02T00:00Z",
-  "age_hours": 51,
-  "summary": ""
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-  "url": "https://openai.com/business/customer-stories/godaddy",
-  "published": "2026-12-02T00:00Z",
-  "age_hours": 51,
-  "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Momentic builds software tests that adapt as products change",
-  "url": "https://openai.com/business/customer-stories/momentic",
-  "published": "2026-12-02T00:00Z",
-  "age_hours": 51,
-  "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Bringing dots to more people in ChatGPT",
-  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-  "published": "2026-12-02T00:00Z",
-  "age_hours": 51,
-  "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
- },
- {
-  "source": "THE Journal",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Call for Opinions: 2027 Predictions for Education IT",
-  "url": "https://thejournal.com/articles/2026/12/01/call-for-opinions-2027-predictions-for-education-it.aspx",
-  "published": "2026-12-01T18:03Z",
-  "age_hours": 57,
-  "summary": "How will the technology landscape in education change in the coming year? We're inviting our readership to weigh in with their predictions, wishes, or worries for 2027."
- },
- {
-  "source": "THE Journal",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "States Must Be Accountable for What Happens After Testing",
-  "url": "https://thejournal.com/articles/2026/12/01/states-must-be-accountable-for-what-happens-after-testing.aspx",
-  "published": "2026-12-01T17:09Z",
-  "age_hours": 58,
-  "summary": "A state should not call its assessment system successful while students identified as struggling continue without support."
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "OpenAI and AWS expand partnership at re:Invent",
-  "url": "https://openai.com/index/openai-aws-reinvent-2026",
-  "published": "2026-12-01T16:30Z",
-  "age_hours": 59,
-  "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-  "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-  "published": "2026-12-01T15:50Z",
-  "age_hours": 60,
-  "summary": ""
- },
- {
-  "source": "The Conversation — Canada Education",
-  "cat": "skola",
-  "lang": "en",
-  "title": "The ruling over Québec’s Bill 21 leaves important educational questions unresolved",
-  "url": "https://theconversation.com/the-ruling-over-quebecs-bill-21-leaves-important-educational-questions-unresolved-297794",
-  "published": "2026-12-01T14:37Z",
-  "age_hours": 61,
-  "summary": "Constitutional validity is no guarantee of sound approaches to helping people learn how to live well together and become engaged citizens through education."
- },
- {
-  "source": "EdTech Magazine K-12",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "The College AI Problem Starts in High School",
-  "url": "https://edtechmagazine.com/k12/article/2026/12/college-ai-problem-starts-high-school",
-  "published": "2026-12-01T14:35Z",
-  "age_hours": 56,
-  "summary": "In June, I was accepted to present at the 2026 EDUCAUSE Annual Conference as a rising high school senior. When I entered my birthdate into the registration form, I got an error saying my birth year, 2008, was invalid. The form only accepted 2005 or earlier. In the rooms where decisions about student-facing ed tech get made, systems built without students are all too familiar. Our current feedback "
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Skolverket vill skjuta på betygsreform",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/skolverket-vill-skjuta-pa-betygsreform/",
-  "published": "2026-12-01T14:29Z",
-  "age_hours": 62,
-  "summary": "Skolverket vill skjuta fram den planerade betygsreformen i gymnasieskolan. Myndigheten behöver mer tid för att testa alla steg i den centrala rättningen av nationella slutprov."
- },
- {
-  "source": "The Conversation — Education",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "New Farmers of America taught Black boys to envision futures in agriculture at a time when racism made it difficult to imagine",
-  "url": "https://theconversation.com/new-farmers-of-america-taught-black-boys-to-envision-futures-in-agriculture-at-a-time-when-racism-made-it-difficult-to-imagine-295126",
-  "published": "2026-12-01T13:38Z",
-  "age_hours": 62,
-  "summary": "From 1935 to 1965, the organization offered rural Black boys and young men a chance to reclaim their agricultural heritage, on their own terms."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Ledare: Bredda kraven till hela styrkedjan",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/ledare-bredda-kraven-till-hela-styrkedjan/",
-  "published": "2026-12-01T11:30Z",
-  "age_hours": 65,
-  "summary": "Systematiskt kvalitetsarbete är en självklar grundbult i vårt samhällsuppdrag. Hur reglerat och likformigt det behöver vara är däremot en annan fråga. Mitt förslag är därför att bredda kraven på systematik till hela styrkedjan, skriver Ann-Charlotte Gavelin Rydman."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Yrkesetiska rådet: Så kan du agera när relationen med hemmet skaver",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/yrkesetiska-radet-sa-kan-du-agera-nar-relationen-med-hemmet-skaver/",
-  "published": "2026-12-01T10:41Z",
-  "age_hours": 66,
-  "summary": "Sveriges Skolledares yrkesetiska råd om när relationen till vårdnads­havare skaver, utifrån skolledarnas yrkesetik."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Så höjer Bo kvaliteten på den anpassade grundskolan",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/sa-hojer-bo-kvaliteten-pa-den-anpassade-grundskolan/",
-  "published": "2026-12-01T10:41Z",
-  "age_hours": 66,
-  "summary": "Arbetet med det systematiska kvalitetsarbetet intensifierades för skolledningen på anpassade grundskolan Solbergaskolan när Lgr11 kom. Nu har biträdande rektor Bo Carlgren utsetts till årets biträdande rektor i Stockholms stad – bland annat på grund av SKA-arbetet."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Rådet om SKA: ”Sätt de viktigaste vardagsbehoven först”",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/radet-om-ska-satt-de-viktigaste-vardagsbehoven-forst/",
-  "published": "2026-12-01T10:41Z",
-  "age_hours": 66,
-  "summary": "Noggranna analyser av de behov som finns i vardagen och mod att ställa de viktiga varför-frågorna. Det är vad som krävs för ett väl fungerade systematiskt kvalitetsarbete. Det menar Malin Ullman, verksamhetsutvecklare i Region Skåne."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Forskaren: Dubbla signaler om vad SKA-arbetet är till för",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/forskaren-dubbla-signaler-om-vad-ska-arbetet-ar-till-for/",
-  "published": "2026-12-01T10:41Z",
-  "age_hours": 66,
-  "summary": "Vilken logik ska styra det systematiska kvalitetsarbetet? Juridiken eller det professionella omdömet? Skolverket och Skolinspektionen är på kollisionskurs. Det menar Håkan Eilard, forskare på Karlstads universitet, som anser att politikerna måste ta ställning till den frågan."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Spelet om SKA: Vad ska styra kvalitetsarbetet?",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/spelet-om-ska-vad-ska-styra-kvalitetsarbetet/",
-  "published": "2026-12-01T10:41Z",
-  "age_hours": 66,
-  "summary": "Var är vi? Vart ska vi? Hur gör vi? Hur blev det? Fyra frågor som det lagstadgade systematiska kvalitetsarbetet, SKA, ska ge svar på i skolans värld. Men hur det ska utformas och fungera har genom åren snarare väckt fler frågor än gett svar."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Linnea Lindquist får medalj: ”Gör det här tills dagen vi har ett rimligt skolsystem”",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/linnea-lindquist-far-medalj-gor-det-har-tills-dagen-vi-har-ett-rimligt-skolsystem/",
-  "published": "2026-12-01T10:36Z",
-  "age_hours": 66,
-  "summary": "Skolledaren och debattören Linnea Lindquist har tilldelats Medaljen för betydande fostrargärning av Kungliga Patriotiska Sällskapet. – Det känns lite märkligt, jag har aldrig fått någon medalj tidigare. Men så klart är det roligt att få något så fint, säger hon."
  }
 ]

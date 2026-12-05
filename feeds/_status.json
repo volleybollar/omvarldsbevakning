@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T03:28:58Z",
-  "ok": 18,
-  "failed": 3,
+  "updated": "2026-12-05T11:03:00Z",
+  "ok": 17,
+  "failed": 4,
   "feeds": [
     {
       "id": "openai",
@@ -10,7 +10,7 @@
       "lang": "en",
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
-      "bytes": 879500
+      "bytes": 880744
     },
     {
       "id": "anthropic",
@@ -73,7 +73,7 @@
       "lang": "en",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "bytes": 17412
+      "bytes": 16924
     },
     {
       "id": "huggingface",
@@ -82,7 +82,7 @@
       "lang": "en",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "bytes": 274313
+      "bytes": 274660
     },
     {
       "id": "midjourney",
@@ -127,7 +127,7 @@
       "lang": "en",
       "url": "https://thejournal.com/rss-feeds/all-articles.aspx",
       "ok": true,
-      "bytes": 24872
+      "bytes": 23506
     },
     {
       "id": "eschoolnews",
@@ -136,7 +136,7 @@
       "lang": "en",
       "url": "https://www.eschoolnews.com/feed/",
       "ok": true,
-      "bytes": 1947966
+      "bytes": 1947704
     },
     {
       "id": "conversation_edu",
@@ -154,7 +154,7 @@
       "lang": "en",
       "url": "https://edtechmagazine.com/k12/rss.xml",
       "ok": true,
-      "bytes": 10834
+      "bytes": 10872
     },
     {
       "id": "edufi",
@@ -180,8 +180,8 @@
       "cat": "skola",
       "lang": "sv",
       "url": "https://www.skolledaren.se/rss",
-      "ok": true,
-      "bytes": 37760
+      "ok": false,
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "id": "regeringen",
@@ -203,7 +203,7 @@
         "undervisning"
       ],
       "ok": true,
-      "bytes": 101406
+      "bytes": 101210
     }
   ]
 }
