@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-05T11:03:00Z",
-  "ok": 17,
-  "failed": 4,
+  "updated": "2026-12-06T10:44:24Z",
+  "ok": 19,
+  "failed": 2,
   "feeds": [
     {
       "id": "openai",
@@ -10,7 +10,7 @@
       "lang": "en",
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
-      "bytes": 880744
+      "bytes": 881430
     },
     {
       "id": "anthropic",
@@ -19,7 +19,7 @@
       "lang": "en",
       "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/refs/heads/main/feeds/feed_anthropic_news.xml",
       "ok": true,
-      "bytes": 143225
+      "bytes": 143903
     },
     {
       "id": "google_ai",
@@ -36,8 +36,8 @@
       "cat": "ai",
       "lang": "en",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "error": "svaret är inte RSS eller Atom (troligen en HTML-sida)"
+      "ok": true,
+      "bytes": 66644
     },
     {
       "id": "microsoft",
@@ -46,7 +46,7 @@
       "lang": "en",
       "url": "https://blogs.microsoft.com/feed/",
       "ok": true,
-      "bytes": 128118
+      "bytes": 128117
     },
     {
       "id": "apple",
@@ -73,7 +73,7 @@
       "lang": "en",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "bytes": 16924
+      "bytes": 16818
     },
     {
       "id": "huggingface",
@@ -180,8 +180,8 @@
       "cat": "skola",
       "lang": "sv",
       "url": "https://www.skolledaren.se/rss",
-      "ok": false,
-      "error": "HTTP Error 500: Internal Server Error"
+      "ok": true,
+      "bytes": 38168
     },
     {
       "id": "regeringen",
