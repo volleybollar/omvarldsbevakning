@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T10:44:24Z",
-  "ok": 19,
-  "failed": 2,
+  "updated": "2026-12-07T11:56:41Z",
+  "ok": 18,
+  "failed": 3,
   "feeds": [
     {
       "id": "openai",
@@ -36,8 +36,8 @@
       "cat": "ai",
       "lang": "en",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "bytes": 66644
+      "ok": false,
+      "error": "svaret är inte RSS eller Atom (troligen en HTML-sida)"
     },
     {
       "id": "microsoft",
@@ -46,7 +46,7 @@
       "lang": "en",
       "url": "https://blogs.microsoft.com/feed/",
       "ok": true,
-      "bytes": 128117
+      "bytes": 128101
     },
     {
       "id": "apple",
@@ -73,7 +73,7 @@
       "lang": "en",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "bytes": 16818
+      "bytes": 16381
     },
     {
       "id": "huggingface",
@@ -100,7 +100,7 @@
       "lang": "en",
       "url": "https://edsurge.com/articles_rss",
       "ok": true,
-      "bytes": 481398
+      "bytes": 481902
     },
     {
       "id": "classtechtips",
@@ -118,7 +118,7 @@
       "lang": "en",
       "url": "https://cultofpedagogy.com/feed",
       "ok": true,
-      "bytes": 374306
+      "bytes": 359620
     },
     {
       "id": "thejournal",
@@ -127,7 +127,7 @@
       "lang": "en",
       "url": "https://thejournal.com/rss-feeds/all-articles.aspx",
       "ok": true,
-      "bytes": 23506
+      "bytes": 21332
     },
     {
       "id": "eschoolnews",
@@ -136,7 +136,7 @@
       "lang": "en",
       "url": "https://www.eschoolnews.com/feed/",
       "ok": true,
-      "bytes": 1947704
+      "bytes": 1945345
     },
     {
       "id": "conversation_edu",
@@ -163,7 +163,7 @@
       "lang": "en",
       "url": "https://www.oph.fi/en/latest.rss",
       "ok": true,
-      "bytes": 18010
+      "bytes": 18330
     },
     {
       "id": "conversation_canada",
@@ -181,7 +181,7 @@
       "lang": "sv",
       "url": "https://www.skolledaren.se/rss",
       "ok": true,
-      "bytes": 38168
+      "bytes": 38076
     },
     {
       "id": "regeringen",
