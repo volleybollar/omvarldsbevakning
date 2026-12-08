@@ -1,12 +1,162 @@
 [
  {
+  "source": "The Conversation — Education",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "Historic cemeteries show more than names – they reveal hidden and forgotten histories of people across the US",
+  "url": "https://theconversation.com/historic-cemeteries-show-more-than-names-they-reveal-hidden-and-forgotten-histories-of-people-across-the-us-292085",
+  "published": "2026-12-08T13:13Z",
+  "age_hours": 0,
+  "summary": "A walk through historic cemeteries offers a different way to understand the state’s Native American roots, class conflicts, racial divides and tragic events."
+ },
+ {
+  "source": "Microsoft AI Blog",
+  "cat": "ai",
+  "lang": "en",
+  "title": "AI safety can’t wait We need bold action now to protect the public",
+  "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+  "published": "2026-12-08T12:00Z",
+  "age_hours": 2,
+  "summary": "<p>AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From...</p> <p>The post <a href=\"h"
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+  "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+  "published": "2026-12-08T11:00Z",
+  "age_hours": 3,
+  "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
+ },
+ {
+  "source": "eSchool News",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "Why reading interventions fail",
+  "url": "https://www.eschoolnews.com/innovative-teaching/2026/12/08/why-reading-interventions-fail/",
+  "published": "2026-12-08T10:00Z",
+  "age_hours": 4,
+  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/09/reading-interventions-dyslexia.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"New York is investing in earlier dyslexia identification, but identifying struggling readers is only the first step in reading interventions.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpri"
+ },
+ {
+  "source": "OpenAI News",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "url": "https://openai.com/index/millennium-expands-openai-access",
+  "published": "2026-12-08T05:00Z",
+  "age_hours": 9,
+  "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+ },
+ {
+  "source": "Hugging Face Blog",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Post-quantum SSH on the Hub",
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "published": "2026-12-08T00:00Z",
+  "age_hours": 14,
+  "summary": ""
+ },
+ {
+  "source": "THE Journal",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "Microsoft Highlights AI Safety in New Guide for Schools",
+  "url": "https://thejournal.com/articles/2026/12/07/microsoft-highlights-ai-safety-in-new-guide-for-schools.aspx",
+  "published": "2026-12-07T23:41Z",
+  "age_hours": 14,
+  "summary": "In an effort to reassure parents and educators that the growing presence of artificial intelligence in classrooms won't come at the expense of student privacy, safety, or independent learning, Microsoft has published a new guide, \"Understanding AI for Schools,\" that outlines how its education-focused AI products work, what protections are in place, and how much control school administrators have o"
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Instinct and DoorDash team up for agent-led deliveries",
+  "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+  "published": "2026-12-07T23:21Z",
+  "age_hours": 14,
+  "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+  "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+  "published": "2026-12-07T21:23Z",
+  "age_hours": 16,
+  "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Suno wants to redefine what counts as AI-generated music with new label",
+  "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+  "published": "2026-12-07T20:00Z",
+  "age_hours": 18,
+  "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+ },
+ {
+  "source": "EdTech Magazine K-12",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "Staffing Strategies for Under-Resourced K–12 IT Departments",
+  "url": "https://edtechmagazine.com/k12/article/2026/12/staffing-strategies-under-resourced-k-12-it-departments",
+  "published": "2026-12-07T17:04Z",
+  "age_hours": 16,
+  "summary": "The work of K–12 IT departments has grown significantly in recent years, but most are running lean teams that are trying to handle more work than ever. According to CoSN’s U.S State of EdTech 2026 report, 58% of districts say they are understaffed when it comes to instructional support, and 65% say they lack the staff needed for district cybersecurity.&nbsp; At Niles Township High School District "
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+  "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+  "published": "2026-12-07T15:47Z",
+  "age_hours": 22,
+  "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+  "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+  "published": "2026-12-07T14:09Z",
+  "age_hours": 23,
+  "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Cohere updates its open source transcription model, launches a nano version",
+  "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+  "published": "2026-12-07T14:00Z",
+  "age_hours": 24,
+  "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+  "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+  "published": "2026-12-07T13:00Z",
+  "age_hours": 25,
+  "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+ },
+ {
   "source": "Skolledaren",
   "cat": "skola",
   "lang": "sv",
   "title": "Krönika: Vill vi verkligen tillbaka till 80-talet för att nå höga Pisa-resultat?",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/kronika-vill-vi-verkligen-tillbaka-till-80-talet-for-att-na-hoga-pisa-resultat/",
   "published": "2026-12-07T11:15Z",
-  "age_hours": 2,
+  "age_hours": 27,
   "summary": "Dagens barn och unga är inte som de som gick i skolan på 80-talet, och tur är väl det. Det innebär, i mitt huvud, att vi måste möta dem där de är, inte vilja vrida klockan tillbaka 50 år, skriver Torbjörn Hanö, författare och tidigare skolledare."
  },
  {
@@ -16,8 +166,8 @@
   "title": "As AI use rises, is guidance keeping pace?",
   "url": "https://www.eschoolnews.com/digital-learning/2026/12/07/as-ai-use-rises-is-guidance-keeping-pace/",
   "published": "2026-12-07T10:00Z",
-  "age_hours": 2,
-  "summary": "<img width=\"600\" height=\"400\" src=\"https://www.eschoolnews.com/files/2025/11/AI-use-schools-600x400.jpeg\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"As AI becomes a fixture in schools, educators and students need reliable guidance on how to use it well--especially as AI use evolves.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" s"
+  "age_hours": 28,
+  "summary": "<img width=\"600\" height=\"400\" src=\"https://www.eschoolnews.com/files/2025/11/AI-use-schools-600x400.jpeg\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"As AI becomes a fixture in schools, educators and students need reliable guidance on how to use it well--especially as AI use evolves.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" srcset=\"https://www.es"
  },
  {
   "source": "Finnish National Agency for Education (EDUFI/OPH)",
@@ -26,7 +176,7 @@
   "title": "Digital environments offer young people a sense of community, but also disturbing content – THL and the Finnish National Agency for Education are preparing  recommendations for use of digital media",
   "url": "https://www.oph.fi/en/news/2026/digital-environments-offer-young-people-sense-community-also-disturbing-content-thl-and",
   "published": "2026-12-07T09:38Z",
-  "age_hours": 4,
+  "age_hours": 30,
   "summary": "The Finnish Institute for Health and Welfare (THL) and the Finnish National Agency for Education (EDUFI) are preparing recommendations for the recreational use of digital devices for 13–18-year-olds. To support the preparation, discussion sessions have been held with young people across Finland. More than 200 young people have taken part. A clear shared message from the young people is that digita"
  },
  {
@@ -36,8 +186,18 @@
   "title": "Beyond the Panel: Why Your Interactive Display’s Processing Power Matters More Than You Think",
   "url": "https://www.edsurge.com/news/beyond-the-panel-why-your-interactive-displays-processing-power-matters-more-than-you-think",
   "published": "2026-12-07T00:00Z",
-  "age_hours": 12,
+  "age_hours": 38,
   "summary": "How modular OPS technology turns front-of-room displays into standardized, upgradable classroom hubs — simplifying IT management and extending hardware ..."
+ },
+ {
+  "source": "Hugging Face Blog",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Harness Adapters for All, Now!",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "published": "2026-12-07T00:00Z",
+  "age_hours": 38,
+  "summary": ""
  },
  {
   "source": "TechCrunch AI",
@@ -46,17 +206,17 @@
   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
   "published": "2026-12-06T21:42Z",
-  "age_hours": 14,
+  "age_hours": 40,
   "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
  },
  {
   "source": "TechCrunch AI",
   "cat": "ai",
   "lang": "en",
-  "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+  "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
   "published": "2026-12-06T21:03Z",
-  "age_hours": 15,
+  "age_hours": 41,
   "summary": "This was probably inevitable."
  },
  {
@@ -66,7 +226,7 @@
   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
   "published": "2026-12-06T20:29Z",
-  "age_hours": 15,
+  "age_hours": 41,
   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
  },
  {
@@ -76,8 +236,8 @@
   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
   "published": "2026-12-06T16:32Z",
-  "age_hours": 19,
-  "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+  "age_hours": 45,
+  "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”"
  },
  {
   "source": "Cult of Pedagogy",
@@ -86,7 +246,7 @@
   "title": "Four Stealth Moves for Better Classroom Management",
   "url": "https://www.cultofpedagogy.com/stealth-classroom-management/",
   "published": "2026-12-06T16:11Z",
-  "age_hours": 20,
+  "age_hours": 45,
   "summary": "<p>Sometimes our attempts to stop disruptive behavior create an even bigger disruption. These four subtle moves can help us avoid that.</p> The post <a href=\"https://www.cultofpedagogy.com/stealth-classroom-management/\">Four Stealth Moves for Better Classroom Management</a> first appeared on <a href=\"https://www.cultofpedagogy.com\">Cult of Pedagogy</a>."
  },
  {
@@ -96,7 +256,7 @@
   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
   "published": "2026-12-05T20:22Z",
-  "age_hours": 40,
+  "age_hours": 65,
   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
  },
  {
@@ -106,7 +266,7 @@
   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
   "published": "2026-12-05T18:51Z",
-  "age_hours": 41,
+  "age_hours": 67,
   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
  },
  {
@@ -116,117 +276,7 @@
   "title": "Jensen Huang does not recall",
   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
   "published": "2026-12-05T16:45Z",
-  "age_hours": 43,
+  "age_hours": 69,
   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-  "published": "2026-12-05T09:00Z",
-  "age_hours": 51,
-  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-  "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-  "published": "2026-12-05T01:29Z",
-  "age_hours": 58,
-  "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-  "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-  "published": "2026-12-05T00:14Z",
-  "age_hours": 60,
-  "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
- },
- {
-  "source": "Anthropic News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-  "published": "2026-12-05T00:00Z",
-  "age_hours": 60,
-  "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-  "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-  "published": "2026-12-04T22:07Z",
-  "age_hours": 62,
-  "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-  "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-  "published": "2026-12-04T21:02Z",
-  "age_hours": 63,
-  "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-  "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-  "published": "2026-12-04T18:52Z",
-  "age_hours": 65,
-  "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Expanding AI access for California’s public servants",
-  "url": "https://openai.com/index/expanding-ai-access-california-government",
-  "published": "2026-12-04T16:00Z",
-  "age_hours": 68,
-  "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Ash: a leading Physical AI model built for the edge",
-  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-  "published": "2026-12-04T15:30Z",
-  "age_hours": 68,
-  "summary": ""
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "The biggest obstacle to runaway AI is paying for compute",
-  "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-  "published": "2026-12-04T13:00Z",
-  "age_hours": 71,
-  "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
- },
- {
-  "source": "EdTech Magazine K-12",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "How Community Partnerships Help Classroom Technology Succeed",
-  "url": "https://edtechmagazine.com/k12/article/2026/12/how-community-partnerships-help-classroom-technology-succeed",
-  "published": "2026-12-04T12:08Z",
-  "age_hours": 67,
-  "summary": "Districts need to keep aging student devices running, and rising costs are making that increasingly problematic. “Laptops have become as essential to learning as pens, paper and textbooks once were,” says Jennifer Wadland, vice president of U.S. commercial sales at Acer America. But the AI-driven demand for processing and storage is busting K–12 budgets. “We’re talking about an increase of over 20"
  }
 ]
