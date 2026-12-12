@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Omvärldsbevakning — 20261212</title>
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --dark-blue:   #1B2A4A;
+      --dark-blue2:  #243660;
+      --light-blue:  #2E7DB5;
+      --light-blue2: #1C6499;
+      --orange:      #E8792B;
+      --orange2:     #C96320;
+      --bg:          #0F1923;
+      --bg2:         #161F2E;
+      --surface:     #1E2C3F;
+      --surface2:    #263345;
+      --border:      rgba(255,255,255,0.08);
+      --text:        #E8EDF5;
+      --text-muted:  #8A9BB5;
+      --text-dim:    #5C6E8A;
+      --white:       #FFFFFF;
+      --shadow:      0 4px 24px rgba(0,0,0,0.4);
+      --radius:      12px;
+      --radius-sm:   8px;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* ===== TOPBAR / HEADER ===== */
+    .topbar {
+      background: linear-gradient(135deg, var(--dark-blue) 0%, #0D1829 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      backdrop-filter: blur(12px);
+    }
+    .topbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .topbar-icon {
+      width: 36px; height: 36px;
+      background: linear-gradient(135deg, var(--light-blue), var(--dark-blue));
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+    }
+    .topbar-title { font-size: 1.1rem; font-weight: 700; letter-spacing: -0.02em; color: var(--white); }
+    .topbar-date { font-size: 0.8rem; color: var(--text-muted); margin-top: 1px; }
+    .topbar-actions { display: flex; gap: 10px; align-items: center; }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 16px; border-radius: 8px; font-size: 0.82rem;
+      font-weight: 600; cursor: pointer; border: none; transition: all 0.15s ease;
+      text-decoration: none; white-space: nowrap;
+    }
+    .btn-primary { background: var(--light-blue); color: var(--white); }
+    .btn-primary:hover { background: var(--light-blue2); transform: translateY(-1px); }
+    .btn-orange { background: var(--orange); color: var(--white); }
+    .btn-orange:hover { background: var(--orange2); transform: translateY(-1px); }
+    .btn-ghost {
+      background: rgba(255,255,255,0.06); color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.12); color: var(--text); }
+    .btn-sm { padding: 6px 12px; font-size: 0.78rem; }
+
+    /* ===== MAIN LAYOUT ===== */
+    .main-wrapper { max-width: 1280px; margin: 0 auto; padding: 2rem; }
+
+    /* ===== STATS BAR ===== */
+    .stats-bar {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 1rem; margin-bottom: 2rem;
+    }
+    .stat-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.2rem 1.5rem;
+      display: flex; align-items: center; gap: 14px;
+      transition: transform 0.15s;
+    }
+    .stat-card:hover { transform: translateY(-2px); }
+    .stat-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+    .stat-dot-blue { background: var(--dark-blue); box-shadow: 0 0 8px var(--dark-blue); }
+    .stat-dot-lblue { background: var(--light-blue); box-shadow: 0 0 8px var(--light-blue); }
+    .stat-dot-orange { background: var(--orange); box-shadow: 0 0 8px var(--orange); }
+    .stat-label { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 2px; }
+    .stat-count { font-size: 1.4rem; font-weight: 800; color: var(--white); }
+
+    /* ===== SECTION HEADERS ===== */
+    .section { margin-bottom: 3rem; }
+    .section-header {
+      display: flex; align-items: center; gap: 14px;
+      padding: 1.2rem 1.5rem; border-radius: var(--radius) var(--radius) 0 0;
+      margin-bottom: 0;
+    }
+    .section-header-ai      { background: linear-gradient(135deg, var(--dark-blue), var(--dark-blue2)); border-left: 4px solid var(--dark-blue); }
+    .section-header-digital { background: linear-gradient(135deg, var(--light-blue2), var(--light-blue)); border-left: 4px solid var(--light-blue); }
+    .section-header-school  { background: linear-gradient(135deg, var(--orange2), var(--orange)); border-left: 4px solid var(--orange); }
+    .section-header-icon { font-size: 1.5rem; }
+    .section-header-text h2 { font-size: 1.15rem; font-weight: 800; color: var(--white); letter-spacing: -0.02em; }
+    .section-header-text p  { font-size: 0.78rem; color: rgba(255,255,255,0.65); margin-top: 2px; }
+    .section-header-badge {
+      margin-left: auto; background: rgba(0,0,0,0.2);
+      padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;
+      font-weight: 700; color: rgba(255,255,255,0.8);
+    }
+
+    /* ===== NEWS GRID ===== */
+    .news-grid {
+      display: grid; gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-top: none;
+      border-radius: 0 0 var(--radius) var(--radius);
+      overflow: hidden;
+    }
+    .news-card {
+      background: var(--surface);
+      padding: 1.4rem 1.5rem;
+      display: grid;
+      grid-template-columns: 24px 1fr;
+      gap: 14px;
+      align-items: start;
+      transition: background 0.15s;
+      cursor: default;
+    }
+    .news-card:hover { background: var(--surface2); }
+    .news-card.selected { background: rgba(46,125,181,0.12); }
+    .news-card.selected-orange { background: rgba(232,121,43,0.12); }
+
+    /* Checkbox styling */
+    .news-checkbox {
+      width: 20px; height: 20px; border-radius: 5px;
+      border: 2px solid var(--border);
+      background: transparent; cursor: pointer;
+      appearance: none; -webkit-appearance: none;
+      transition: all 0.15s; margin-top: 2px; flex-shrink: 0;
+    }
+    .news-checkbox:hover { border-color: var(--light-blue); }
+    .news-checkbox:checked {
+      background: var(--light-blue); border-color: var(--light-blue);
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3E%3C/svg%3E");
+    }
+    .section-header-school ~ .news-grid .news-checkbox:checked,
+    .school-check:checked {
+      background: var(--orange); border-color: var(--orange);
+    }
+
+    /* News content */
+    .news-content {}
+    .news-meta {
+      display: flex; align-items: center; gap: 8px;
+      margin-bottom: 6px; flex-wrap: wrap;
+    }
+    .news-source {
+      font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--text-muted);
+    }
+    .news-source-ai     { color: #7BA3D8; }
+    .news-source-digital{ color: #5BB8F5; }
+    .news-source-school { color: #F5A04F; }
+    .news-time { font-size: 0.72rem; color: var(--text-dim); }
+    .news-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--text-dim); }
+    .news-country {
+      font-size: 0.68rem; padding: 1px 7px; border-radius: 10px;
+      background: rgba(255,255,255,0.06); color: var(--text-muted);
+      font-weight: 600;
+    }
+    .news-title {
+      font-size: 0.98rem; font-weight: 700; color: var(--white);
+      line-height: 1.35; margin-bottom: 8px; letter-spacing: -0.01em;
+    }
+    .news-desc {
+      font-size: 0.855rem; color: var(--text-muted);
+      line-height: 1.6; margin-bottom: 10px;
+    }
+    .news-link {
+      font-size: 0.78rem; color: var(--light-blue);
+      text-decoration: none; font-weight: 600;
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .news-link:hover { color: #7AC3F5; text-decoration: underline; }
+    .news-link-orange { color: var(--orange); }
+    .news-link-orange:hover { color: #F5A04F; }
+
+    /* ===== CAROUSEL TOOLBAR ===== */
+    .carousel-toolbar {
+      position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%);
+      background: var(--surface); border: 1px solid rgba(46,125,181,0.4);
+      border-radius: 50px; padding: 10px 20px;
+      display: flex; align-items: center; gap: 16px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.6), 0 0 0 1px rgba(46,125,181,0.2);
+      backdrop-filter: blur(12px);
+      transition: all 0.2s ease; opacity: 0; pointer-events: none;
+      z-index: 200;
+    }
+    .carousel-toolbar.visible { opacity: 1; pointer-events: all; }
+    .carousel-toolbar-count {
+      font-size: 0.85rem; color: var(--text-muted); white-space: nowrap;
+    }
+    .carousel-toolbar-count strong { color: var(--light-blue); }
+
+    /* ===== EXPORT BAR ===== */
+    .export-bar {
+      display: flex; gap: 10px; align-items: center;
+      padding: 1rem 1.5rem; background: var(--bg2);
+      border: 1px solid var(--border); border-radius: var(--radius);
+      margin-bottom: 2rem; flex-wrap: wrap;
+    }
+    .export-bar-label { font-size: 0.82rem; color: var(--text-muted); margin-right: 6px; }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      text-align: center; padding: 3rem 2rem;
+      border-top: 1px solid var(--border);
+      color: var(--text-dim); font-size: 0.78rem;
+    }
+    .footer a { color: var(--text-muted); text-decoration: none; }
+    .footer a:hover { color: var(--text); }
+
+    /* ===== CAROUSEL MODAL ===== */
+    .modal-overlay {
+      display: none; position: fixed; inset: 0;
+      background: rgba(0,0,0,0.85); z-index: 1000;
+      align-items: center; justify-content: center;
+      padding: 2rem;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; width: 100%; max-width: 900px;
+      max-height: 90vh; overflow-y: auto;
+      box-shadow: 0 24px 80px rgba(0,0,0,0.8);
+    }
+    .modal-header {
+      padding: 1.5rem 2rem; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      position: sticky; top: 0; background: var(--surface); z-index: 10;
+    }
+    .modal-header h3 { font-size: 1.1rem; font-weight: 800; color: var(--white); }
+    .modal-close {
+      width: 32px; height: 32px; border-radius: 8px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: var(--text-muted); cursor: pointer; font-size: 1.1rem;
+      display: flex; align-items: center; justify-content: center;
+      transition: all 0.15s;
+    }
+    .modal-close:hover { background: rgba(255,255,255,0.12); color: var(--white); }
+    .modal-body { padding: 2rem; }
+
+    /* ===== CAROUSEL PREVIEW ===== */
+    .carousel-preview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 12px; margin-bottom: 1.5rem;
+    }
+    .carousel-slide {
+      aspect-ratio: 4/5; border-radius: 12px; padding: 1.8rem 1.5rem;
+      display: flex; flex-direction: column; justify-content: space-between;
+      cursor: default; border: 1px solid rgba(255,255,255,0.06);
+      position: relative;
+    }
+    .slide-arrow {
+      position: absolute; bottom: 1rem; right: 1.2rem;
+      color: rgba(255,255,255,0.75); font-size: 1.5rem; font-weight: 300;
+      line-height: 1; pointer-events: none;
+    }
+    .carousel-slide-0 { background: linear-gradient(135deg, var(--dark-blue), #0D1829); }
+    .carousel-slide-ai { background: linear-gradient(145deg, var(--dark-blue), var(--dark-blue2)); }
+    .carousel-slide-digital { background: linear-gradient(145deg, var(--light-blue2), var(--light-blue)); }
+    .carousel-slide-school { background: linear-gradient(145deg, var(--orange2), var(--orange)); }
+    .slide-number { font-size: 0.7rem; font-weight: 800; color: rgba(255,255,255,0.4); letter-spacing: 0.1em; }
+    .slide-logo { font-size: 0.75rem; font-weight: 800; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 0.1em; }
+    .slide-title { font-size: 1rem; font-weight: 800; color: var(--white); line-height: 1.3; letter-spacing: -0.02em; }
+    .slide-source { font-size: 0.7rem; color: rgba(255,255,255,0.5); }
+    .slide-category { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.4); }
+
+    /* ===== PRINT STYLES ===== */
+    @media print {
+      .topbar, .export-bar, .carousel-toolbar, .modal-overlay, .news-checkbox { display: none !important; }
+      body { background: white; color: #111; }
+      .news-card { background: white; border-bottom: 1px solid #eee; }
+      .section-header-ai      { background: #1B2A4A; }
+      .section-header-digital { background: #2E7DB5; }
+      .section-header-school  { background: #E8792B; }
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .main-wrapper { padding: 1rem; }
+      .stats-bar { grid-template-columns: 1fr; }
+      .topbar-actions .btn-ghost { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== STICKY TOPBAR ===== -->
+<header class="topbar">
+  <div class="topbar-brand">
+    <div class="topbar-icon">🌐</div>
+    <div>
+      <div class="topbar-title">Omvärldsbevakning</div>
+      <div class="topbar-date">12 december 2026 &nbsp;·&nbsp; Genererad kl 04:03</div>
+    </div>
+  </div>
+  <div class="topbar-actions">
+    <button class="btn btn-ghost btn-sm" onclick="window.print()">🖨 Skriv ut</button>
+    <button class="btn btn-ghost btn-sm" onclick="copyAllHeadlines()">📋 Kopiera rubriker</button>
+    <button class="btn btn-orange btn-sm" onclick="openCarouselModal()">✦ Skapa LinkedIn-karusell</button>
+  </div>
+</header>
+
+<!-- ===== MAIN CONTENT ===== -->
+<main class="main-wrapper">
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat-card">
+      <div class="stat-dot stat-dot-blue"></div>
+      <div>
+        <div class="stat-label">AI-nyheter</div>
+        <div class="stat-count" id="count-ai">8</div>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-dot stat-dot-lblue"></div>
+      <div>
+        <div class="stat-label">Digitalisering</div>
+        <div class="stat-count" id="count-digital">6</div>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-dot stat-dot-orange"></div>
+      <div>
+        <div class="stat-label">Skola &amp; Utbildning</div>
+        <div class="stat-count" id="count-school">5</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPORT BAR -->
+  <div class="export-bar">
+    <span class="export-bar-label">Exportera:</span>
+    <button class="btn btn-ghost btn-sm" onclick="downloadHTML()">⬇ Ladda ner HTML</button>
+    <button class="btn btn-ghost btn-sm" onclick="copyAllHeadlines()">📋 Kopiera alla rubriker</button>
+    <button class="btn btn-ghost btn-sm" onclick="window.print()">🖨 PDF via utskrift</button>
+    <span style="margin-left:auto; font-size:0.75rem; color:var(--text-dim);">Markera nyheter i listan → Skapa LinkedIn-karusell</span>
+  </div>
+
+  <!-- ===== SECTION 1: AI-NYHETER (DARK BLUE) ===== -->
+  <section class="section" id="section-ai">
+    <div class="section-header section-header-ai">
+      <div class="section-header-icon">🤖</div>
+      <div class="section-header-text">
+        <h2>AI-nyheter</h2>
+        <p>Google · Microsoft · Apple · Anthropic · OpenAI · Higgsfield · OpenArt · Seedance · Nano Banana · m.fl.</p>
+      </div>
+      <div class="section-header-badge" id="badge-ai">8 nyheter</div>
+    </div>
+    <div class="news-grid" id="grid-ai">
+      <div class="news-card" data-title="Sex, drugs, and security clearances: The trouble with nationalizing AI" data-source="TechCrunch AI" data-category="ai" data-desc="U.S. officials are exploring 'soft nationalization' of frontier AI by requiring security clearances for top AI researchers. However, backgrounds common in Silicon Valley — foreign citizenship, past drug use, unconventional lifestyles — could disqualify many of the best researchers. This creates a fundamental tension between national security goals and the ability to recruit and retain AI talent." data-url="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-ai">TechCrunch AI</span><div class="news-dot"></div><span class="news-time">11 hours ago</span></div><div class="news-title">Sex, drugs, and security clearances: The trouble with nationalizing AI</div><div class="news-desc">U.S. officials are exploring 'soft nationalization' of frontier AI by requiring security clearances for top AI researchers. However, backgrounds common in Silicon Valley — foreign citizenship, past drug use, unconventional lifestyles — could disqualify many of the best researchers. This creates a fundamental tension between national security goals and the ability to recruit and retain AI talent.</div><a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="Jensen Huang had another bad day in Congress" data-source="TechCrunch AI" data-category="ai" data-desc="Nvidia CEO Jensen Huang testified before Congress for the third time this month, facing sharp questions about Nvidia chip diversion to restricted countries. Representatives called the situation potentially criminal, with one saying 'it's just nothing good.' Huang presented a plan to prevent unauthorized chip exports using new technical safeguards." data-url="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-ai">TechCrunch AI</span><div class="news-dot"></div><span class="news-time">11 hours ago</span></div><div class="news-title">Jensen Huang had another bad day in Congress</div><div class="news-desc">Nvidia CEO Jensen Huang testified before Congress for the third time this month, facing sharp questions about Nvidia chip diversion to restricted countries. Representatives called the situation potentially criminal, with one saying 'it's just nothing good.' Huang presented a plan to prevent unauthorized chip exports using new technical safeguards.</div><a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="Google engineer resigns over 'reckless pace of AI development'" data-source="TechCrunch AI" data-category="ai" data-desc="After 14 years at Google, software engineer Jeff Klingner publicly resigned, citing the company's reversal of its stance on building AI weapons. Klingner accused Google of a 'reckless pace of AI development' that prioritizes competitive speed over safety. His resignation letter has sparked debate within the tech industry about corporate AI ethics and accountability." data-url="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-ai">TechCrunch AI</span><div class="news-dot"></div><span class="news-time">30 hours ago</span></div><div class="news-title">Google engineer resigns over 'reckless pace of AI development'</div><div class="news-desc">After 14 years at Google, software engineer Jeff Klingner publicly resigned, citing the company's reversal of its stance on building AI weapons. Klingner accused Google of a 'reckless pace of AI development' that prioritizes competitive speed over safety. His resignation letter has sparked debate within the tech industry about corporate AI ethics and accountability.</div><a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="How Mozilla used GPT-6 Cyber to find 146 Firefox bugs" data-source="OpenAI News" data-category="ai" data-desc="Mozilla partnered with OpenAI to test GPT-6 Cyber on Firefox security vulnerabilities, finding 146 bugs in roughly three weeks of automated testing. Browser engineers at Mozilla reviewed all AI-generated findings and approved fixes before they reached users. The collaboration demonstrates AI's growing role in scalable automated security testing for critical software." data-url="https://openai.com/business/customer-stories/mozilla-firefox-security" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-ai">OpenAI News</span><div class="news-dot"></div><span class="news-time">27 hours ago</span></div><div class="news-title">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</div><div class="news-desc">Mozilla partnered with OpenAI to test GPT-6 Cyber on Firefox security vulnerabilities, finding 146 bugs in roughly three weeks of automated testing. Browser engineers at Mozilla reviewed all AI-generated findings and approved fixes before they reached users. The collaboration demonstrates AI's growing role in scalable automated security testing for critical software.</div><a href="https://openai.com/business/customer-stories/mozilla-firefox-security" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="AI agent Instinct rolls out its own app ahead of WhatsApp removal" data-source="TechCrunch AI" data-category="ai" data-desc="AI agent startup Instinct is launching a standalone app after being pushed off WhatsApp as messaging platforms restrict competing third-party AI agents. The move follows a broader trend of AI assistants migrating away from incumbent messaging platforms toward independent apps. Other AI startups, including Twin, are facing similar exclusions from major platforms." data-url="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-ai">TechCrunch AI</span><div class="news-dot"></div><span class="news-time">19 hours ago</span></div><div class="news-title">AI agent Instinct rolls out its own app ahead of WhatsApp removal</div><div class="news-desc">AI agent startup Instinct is launching a standalone app after being pushed off WhatsApp as messaging platforms restrict competing third-party AI agents. The move follows a broader trend of AI assistants migrating away from incumbent messaging platforms toward independent apps. Other AI startups, including Twin, are facing similar exclusions from major platforms.</div><a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="Updating the alignment and AI R&amp;D risk assessments from our August Risk Report" data-source="Anthropic News" data-category="ai" data-desc="Anthropic has published two updates to its August 2026 Risk Report, covering catastrophic risks from AI misalignment and from automated AI research and development. The updates reflect ongoing monitoring of frontier model risks as AI capabilities continue to advance rapidly. These assessments inform both Anthropic's internal safety practices and broader industry policy discussions." data-url="https://www.anthropic.com/news/risk-report-updates" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-ai">Anthropic News</span><div class="news-dot"></div><span class="news-time">51 hours ago</span></div><div class="news-title">Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</div><div class="news-desc">Anthropic has published two updates to its August 2026 Risk Report, covering catastrophic risks from AI misalignment and from automated AI research and development. The updates reflect ongoing monitoring of frontier model risks as AI capabilities continue to advance rapidly. These assessments inform both Anthropic's internal safety practices and broader industry policy discussions.</div><a href="https://www.anthropic.com/news/risk-report-updates" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="Open, Standardized Reporting for the EU AI Office's Harmful Manipulation Evaluations" data-source="Hugging Face Blog" data-category="ai" data-desc="Hugging Face has published a standardized reporting framework for the EU AI Office's evaluations of harmful manipulation in AI systems. The framework aims to bring consistency and transparency to how AI manipulation risks are measured and disclosed across the European Union. The initiative aligns with EU AI Act implementation requirements taking effect in 2026–2027." data-url="https://huggingface.co/blog/evaleval-eu-ai-office" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-ai">Hugging Face Blog</span><div class="news-dot"></div><span class="news-time">51 hours ago</span></div><div class="news-title">Open, Standardized Reporting for the EU AI Office's Harmful Manipulation Evaluations</div><div class="news-desc">Hugging Face has published a standardized reporting framework for the EU AI Office's evaluations of harmful manipulation in AI systems. The framework aims to bring consistency and transparency to how AI manipulation risks are measured and disclosed across the European Union. The initiative aligns with EU AI Act implementation requirements taking effect in 2026–2027.</div><a href="https://huggingface.co/blog/evaleval-eu-ai-office" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?" data-source="Hugging Face Blog" data-category="ai" data-desc="Hugging Face researchers investigate when multi-agent AI 'swarms' outperform single agents, analyzing different communication architectures including shared message boards and collaborative frameworks. The study explores how the structure of agent communication affects problem-solving performance and emergent behavior. The findings have practical implications for designing multi-agent systems in enterprise and educational contexts." data-url="https://huggingface.co/blog/training-swarms-part-2" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-ai">Hugging Face Blog</span><div class="news-dot"></div><span class="news-time">27 hours ago</span></div><div class="news-title">Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</div><div class="news-desc">Hugging Face researchers investigate when multi-agent AI 'swarms' outperform single agents, analyzing different communication architectures including shared message boards and collaborative frameworks. The study explores how the structure of agent communication affects problem-solving performance and emergent behavior. The findings have practical implications for designing multi-agent systems in enterprise and educational contexts.</div><a href="https://huggingface.co/blog/training-swarms-part-2" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2: DIGITALISERING (LIGHT BLUE) ===== -->
+  <section class="section" id="section-digital">
+    <div class="section-header section-header-digital">
+      <div class="section-header-icon">💡</div>
+      <div class="section-header-text">
+        <h2>Digitalisering i skolan</h2>
+        <p>Pedagogisk användning av digitala verktyg · Lärande · Didaktik · Tidsbesparande</p>
+      </div>
+      <div class="section-header-badge" id="badge-digital">6 nyheter</div>
+    </div>
+    <div class="news-grid" id="grid-digital">
+      <div class="news-card" data-title="Visual literacy is a core reading strategy in the age of AI" data-source="eSchool News" data-category="digital" data-desc="As AI-generated content proliferates, visual literacy has become an essential reading skill for students navigating digital information. Educators argue that the ability to critically evaluate visual information helps students detect misinformation and AI-generated material alongside traditional text. The article calls for integrating visual literacy into core reading curriculum as a fundamental competency for the AI era." data-url="https://www.eschoolnews.com/featured/2026/12/11/visual-literacy-is-a-core-reading-strategy-in-the-age-of-ai/" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-digital">eSchool News</span><div class="news-dot"></div><span class="news-time">17 hours ago</span></div><div class="news-title">Visual literacy is a core reading strategy in the age of AI</div><div class="news-desc">As AI-generated content proliferates, visual literacy has become an essential reading skill for students navigating digital information. Educators argue that the ability to critically evaluate visual information helps students detect misinformation and AI-generated material alongside traditional text. The article calls for integrating visual literacy into core reading curriculum as a fundamental competency for the AI era.</div><a href="https://www.eschoolnews.com/featured/2026/12/11/visual-literacy-is-a-core-reading-strategy-in-the-age-of-ai/" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="AI Can Explain the Framework. What Can Your PD Provider Add?" data-source="EdSurge" data-category="digital" data-desc="As AI tools become capable of explaining professional development frameworks clearly and on demand, education PD providers must rethink what they offer. The article argues that AI should raise the bar for professional development rather than replace it, with human facilitators focusing on coaching, community, and context that AI cannot replicate. Schools should now expect more practical value from their PD investments." data-url="https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-digital">EdSurge</span><div class="news-dot"></div><span class="news-time">27 hours ago</span></div><div class="news-title">AI Can Explain the Framework. What Can Your PD Provider Add?</div><div class="news-desc">As AI tools become capable of explaining professional development frameworks clearly and on demand, education PD providers must rethink what they offer. The article argues that AI should raise the bar for professional development rather than replace it, with human facilitators focusing on coaching, community, and context that AI cannot replicate. Schools should now expect more practical value from their PD investments.</div><a href="https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="Teaching AI With Empathy — and an Eye on the Future" data-source="EdSurge" data-category="digital" data-desc="Two educators describe how they help students replace fear of AI with collaboration, critical thinking, and workplace readiness by leading with empathy in the classroom. Their approach frames AI as a tool to work alongside rather than a threat to resist, building student confidence in an AI-integrated professional world. The piece offers a practical model for schools preparing students for careers that will increasingly involve AI collaboration." data-url="https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-digital">EdSurge</span><div class="news-dot"></div><span class="news-time">51 hours ago</span></div><div class="news-title">Teaching AI With Empathy — and an Eye on the Future</div><div class="news-desc">Two educators describe how they help students replace fear of AI with collaboration, critical thinking, and workplace readiness by leading with empathy in the classroom. Their approach frames AI as a tool to work alongside rather than a threat to resist, building student confidence in an AI-integrated professional world. The piece offers a practical model for schools preparing students for careers that will increasingly involve AI collaboration.</div><a href="https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="No AI, no search: Google's announcement gives school districts a tough choice" data-source="The Conversation — Education" data-category="digital" data-desc="Google's decision to integrate AI features into Search by default is forcing school districts to choose between accepting AI-powered search results or finding technical workarounds to block them. Some large public school districts are actively pushing back, implementing network-level filters to disable Google's AI search features. The situation highlights the growing tension between tech companies' AI-first strategies and schools' need to control students' AI exposure." data-url="https://theconversation.com/no-ai-no-search-googles-announcement-gives-school-districts-a-tough-choice-297990" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-digital">The Conversation — Education</span><div class="news-dot"></div><span class="news-time">62 hours ago</span></div><div class="news-title">No AI, no search: Google's announcement gives school districts a tough choice</div><div class="news-desc">Google's decision to integrate AI features into Search by default is forcing school districts to choose between accepting AI-powered search results or finding technical workarounds to block them. Some large public school districts are actively pushing back, implementing network-level filters to disable Google's AI search features. The situation highlights the growing tension between tech companies' AI-first strategies and schools' need to control students' AI exposure.</div><a href="https://theconversation.com/no-ai-no-search-googles-announcement-gives-school-districts-a-tough-choice-297990" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="AI plushies: Naughty and unnecessary or a nice way of encouraging language use?" data-source="The Conversation — Education" data-category="digital" data-desc="A comics journalist teams up with an education scholar to examine research on AI-enabled chatbot toys for children, weighing their potential to encourage language development against risks of privacy and inappropriate content. Studies show mixed results: some conversational AI toys do support early language use, but concerns remain about data collection and content moderation in devices aimed at young children. The piece helps educators and parents evaluate whether these toys have a place in early childhood learning environments." data-url="https://theconversation.com/ai-plushies-naughty-and-unnecessary-or-a-nice-way-of-encouraging-language-use-a-comics-journalist-explores-the-research-297575" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-digital">The Conversation — Education</span><div class="news-dot"></div><span class="news-time">62 hours ago</span></div><div class="news-title">AI plushies: Naughty and unnecessary or a nice way of encouraging language use?</div><div class="news-desc">A comics journalist teams up with an education scholar to examine research on AI-enabled chatbot toys for children, weighing their potential to encourage language development against risks of privacy and inappropriate content. Studies show mixed results: some conversational AI toys do support early language use, but concerns remain about data collection and content moderation in devices aimed at young children. The piece helps educators and parents evaluate whether these toys have a place in early childhood learning environments.</div><a href="https://theconversation.com/ai-plushies-naughty-and-unnecessary-or-a-nice-way-of-encouraging-language-use-a-comics-journalist-explores-the-research-297575" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="How Technology Can Support Creativity and Critical Thinking in the K–12 Classroom" data-source="EdTech Magazine K-12" data-category="digital" data-desc="A multiyear study of more than 17,000 teachers finds that how students use technology matters far more than whether they use it at all. When devices are used for creative production and problem-solving rather than passive consumption, learning outcomes improve significantly across subjects. The research provides concrete guidance for educators designing technology-integrated learning activities that build genuine higher-order thinking skills." data-url="https://edtechmagazine.com/k12/article/2026/12/how-technology-can-support-creativity-and-critical-thinking-k-12-classroom" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-digital">EdTech Magazine K-12</span><div class="news-dot"></div><span class="news-time">62 hours ago</span></div><div class="news-title">How Technology Can Support Creativity and Critical Thinking in the K–12 Classroom</div><div class="news-desc">A multiyear study of more than 17,000 teachers finds that how students use technology matters far more than whether they use it at all. When devices are used for creative production and problem-solving rather than passive consumption, learning outcomes improve significantly across subjects. The research provides concrete guidance for educators designing technology-integrated learning activities that build genuine higher-order thinking skills.</div><a href="https://edtechmagazine.com/k12/article/2026/12/how-technology-can-support-creativity-and-critical-thinking-k-12-classroom" class="news-link" target="_blank" rel="noopener">Las mer &#8594;</a></div></div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3: SKOLA & UTBILDNING (ORANGE) ===== -->
+  <section class="section" id="section-school">
+    <div class="section-header section-header-school">
+      <div class="section-header-icon">🎓</div>
+      <div class="section-header-text">
+        <h2>Skola och utbildning</h2>
+        <p>Sverige · Estland · Finland · Sydkorea · Singapore · Kanada · PISA-toppländer</p>
+      </div>
+      <div class="section-header-badge" id="badge-school">5 nyheter</div>
+    </div>
+    <div class="news-grid" id="grid-school">
+      <div class="news-card" data-title="Ministerns besked om rektorsutredningen: &quot;I grunden positiv&quot;" data-source="Skolledaren" data-category="school" data-desc="Utbildningsminister Simona Mohamsson (L) kommenterar utredningen &quot;Rektor i fokus&quot; som presenterades i januari 2026 och uppger att hon är positiv till flera av förslagen. Utredningen föreslår förändringar i rektorers roll, ansvar och arbetsvillkor i syfte att stärka skolledarskapet i Sverige. Ministerns positiva inställning signalerar att reformer för att förbättra rektorsrollen kan vara på väg." data-url="https://www.skolledaren.se/aktuellt/nyheter/2026/12/ministerns-besked-om-rektorsutredningen-i-grunden-positiv/" data-lang="sv"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-school">Skolledaren</span><div class="news-dot"></div><span class="news-time">60 hours ago</span><div class="news-dot"></div><span class="news-country">SE</span></div><div class="news-title">Ministerns besked om rektorsutredningen: &quot;I grunden positiv&quot;</div><div class="news-desc">Utbildningsminister Simona Mohamsson (L) kommenterar utredningen &quot;Rektor i fokus&quot; som presenterades i januari 2026 och uppger att hon är positiv till flera av förslagen. Utredningen föreslår förändringar i rektorers roll, ansvar och arbetsvillkor i syfte att stärka skolledarskapet i Sverige. Ministerns positiva inställning signalerar att reformer för att förbättra rektorsrollen kan vara på väg.</div><a href="https://www.skolledaren.se/aktuellt/nyheter/2026/12/ministerns-besked-om-rektorsutredningen-i-grunden-positiv/" class="news-link news-link-orange" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="Krönika: Luciatåget sjunger på mångas begäran" data-source="Skolledaren" data-category="school" data-desc="Rektor Anna Lena Oscarson reflekterar i sin krönika över Luciatåget, en av skolans mest omdiskuterade traditioner där alla vill ha en åsikt om hur det ska genomföras. Högtiden väcker starka känslor och komplexa frågor om inkludering, tradition och vem som egentligen bestämmer i den moderna mångkulturella skolan. Krönikan lyfter fram de avvägningar rektorer ständigt gör mellan tradition och förändring." data-url="https://www.skolledaren.se/aktuellt/nyheter/2026/12/kronika-luciataget-sjunger-pa-mangas-begaran/" data-lang="sv"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-school">Skolledaren</span><div class="news-dot"></div><span class="news-time">16 hours ago</span><div class="news-dot"></div><span class="news-country">SE</span></div><div class="news-title">Krönika: Luciatåget sjunger på mångas begäran</div><div class="news-desc">Rektor Anna Lena Oscarson reflekterar i sin krönika över Luciatåget, en av skolans mest omdiskuterade traditioner där alla vill ha en åsikt om hur det ska genomföras. Högtiden väcker starka känslor och komplexa frågor om inkludering, tradition och vem som egentligen bestämmer i den moderna mångkulturella skolan. Krönikan lyfter fram de avvägningar rektorer ständigt gör mellan tradition och förändring.</div><a href="https://www.skolledaren.se/aktuellt/nyheter/2026/12/kronika-luciataget-sjunger-pa-mangas-begaran/" class="news-link news-link-orange" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="Why industry still needs the skills of human mathematicians, despite AI" data-source="The Conversation — Canada Education" data-category="school" data-desc="Although AI has claimed high-profile mathematics prizes, human mathematicians bring uniquely valuable skills that industry still depends on. AI tools excel at solving known problems efficiently, but human mathematicians are needed to formulate new problems, build mathematical intuition, and communicate complex reasoning to non-specialists. The article argues that mathematics education should emphasize these distinctly human capabilities rather than focusing solely on calculation." data-url="https://theconversation.com/why-industry-still-needs-the-skills-of-human-mathematicians-despite-ai-295863" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-school">The Conversation — Canada Education</span><div class="news-dot"></div><span class="news-time">34 hours ago</span><div class="news-dot"></div><span class="news-country">CA</span></div><div class="news-title">Why industry still needs the skills of human mathematicians, despite AI</div><div class="news-desc">Although AI has claimed high-profile mathematics prizes, human mathematicians bring uniquely valuable skills that industry still depends on. AI tools excel at solving known problems efficiently, but human mathematicians are needed to formulate new problems, build mathematical intuition, and communicate complex reasoning to non-specialists. The article argues that mathematics education should emphasize these distinctly human capabilities rather than focusing solely on calculation.</div><a href="https://theconversation.com/why-industry-still-needs-the-skills-of-human-mathematicians-despite-ai-295863" class="news-link news-link-orange" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="Immigrant educators play essential roles in early learning and child care" data-source="The Conversation — Canada Education" data-category="school" data-desc="A new study highlights the critical contributions immigrant educators make to early childhood education and care systems, bringing cultural knowledge and deep understanding of immigrant families that benefits all children. Despite their essential role, immigrant educators often face inequitable working conditions and lack of recognition for their qualifications and experience. The research calls for systemic changes to better support and value the diverse workforce in early learning settings." data-url="https://theconversation.com/immigrant-educators-play-essential-roles-in-early-learning-and-child-care-296385" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-school">The Conversation — Canada Education</span><div class="news-dot"></div><span class="news-time">33 hours ago</span><div class="news-dot"></div><span class="news-country">CA</span></div><div class="news-title">Immigrant educators play essential roles in early learning and child care</div><div class="news-desc">A new study highlights the critical contributions immigrant educators make to early childhood education and care systems, bringing cultural knowledge and deep understanding of immigrant families that benefits all children. Despite their essential role, immigrant educators often face inequitable working conditions and lack of recognition for their qualifications and experience. The research calls for systemic changes to better support and value the diverse workforce in early learning settings.</div><a href="https://theconversation.com/immigrant-educators-play-essential-roles-in-early-learning-and-child-care-296385" class="news-link news-link-orange" target="_blank" rel="noopener">Las mer &#8594;</a></div></div><div class="news-card" data-title="Mark Carney should fund global Canadian studies to strengthen 'Brand Canada'" data-source="The Conversation — Canada Education" data-category="school" data-desc="With Canada investing more than $1.7 billion over 12 years to attract foreign and expatriate researchers, the author argues that similar investment in international Canadian studies programs could strengthen Canada's global educational reputation and soft power. The piece examines how countries use research and education investment as geopolitical tools to build international influence. The proposal is especially timely as Canada navigates an increasingly competitive global landscape for talent and ideas." data-url="https://theconversation.com/mark-carney-should-fund-global-canadian-studies-to-strengthen-brand-canada-298460" data-lang="en"><input type="checkbox" class="news-checkbox"><div class="news-content"><div class="news-meta"><span class="news-source news-source-school">The Conversation — Canada Education</span><div class="news-dot"></div><span class="news-time">30 hours ago</span><div class="news-dot"></div><span class="news-country">CA</span></div><div class="news-title">Mark Carney should fund global Canadian studies to strengthen 'Brand Canada'</div><div class="news-desc">With Canada investing more than $1.7 billion over 12 years to attract foreign and expatriate researchers, the author argues that similar investment in international Canadian studies programs could strengthen Canada's global educational reputation and soft power. The piece examines how countries use research and education investment as geopolitical tools to build international influence. The proposal is especially timely as Canada navigates an increasingly competitive global landscape for talent and ideas.</div><a href="https://theconversation.com/mark-carney-should-fund-global-canadian-studies-to-strengthen-brand-canada-298460" class="news-link news-link-orange" target="_blank" rel="noopener">Las mer &#8594;</a></div></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FLOATING CAROUSEL TOOLBAR ===== -->
+<div class="carousel-toolbar" id="carouselToolbar">
+  <span class="carousel-toolbar-count"><strong id="selectedCount">0</strong> valda för karusell</span>
+  <button class="btn btn-orange btn-sm" onclick="openCarouselModal()">✦ Skapa karusell</button>
+  <button class="btn btn-ghost btn-sm" onclick="clearSelection()">✕ Rensa</button>
+</div>
+
+<!-- ===== CAROUSEL MODAL ===== -->
+<div class="modal-overlay" id="carouselModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>✦ LinkedIn-karusell — Förhandsgranskning</h3>
+      <button class="modal-close" onclick="closeCarouselModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div id="carousel-preview-container"></div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:1rem;">
+        <button class="btn btn-primary" onclick="downloadCarouselHTML()">⬇ Ladda ner karusell som HTML</button>
+        <button class="btn btn-ghost" onclick="window.print()">🖨 Skriv ut / PDF</button>
+        <button class="btn btn-ghost" onclick="closeCarouselModal()">Stäng</button>
+      </div>
+      <p style="font-size:0.78rem; color:var(--text-muted); margin-top:1rem;">
+        Tips: Ladda ner HTML → öppna i webbläsaren → Skriv ut → Spara som PDF → Ladda upp som karusell på LinkedIn.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <p>
+    Omvärldsbevakning för <strong>Johan Lindström</strong> &nbsp;·&nbsp;
+    <a href="https://choosewise.education" target="_blank">choosewise.education</a> &nbsp;·&nbsp;
+    Genererad 12 december 2026 kl 04:03
+  </p>
+  <p style="margin-top:0.5rem;">
+    Källor: 39 verifierade nyhetskällor inom AI, EdTech och utbildning
+  </p>
+</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+  // ─── Checkbox management ──────────────────────────────────────────────────
+  const toolbar = document.getElementById('carouselToolbar');
+  const selectedCountEl = document.getElementById('selectedCount');
+
+  document.addEventListener('change', function(e) {
+    if (e.target.classList.contains('news-checkbox')) {
+      const card = e.target.closest('.news-card');
+      if (e.target.checked) {
+        card.classList.add('selected');
+      } else {
+        card.classList.remove('selected');
+      }
+      updateToolbar();
+    }
+  });
+
+  function updateToolbar() {
+    const count = document.querySelectorAll('.news-checkbox:checked').length;
+    selectedCountEl.textContent = count;
+    toolbar.classList.toggle('visible', count > 0);
+  }
+
+  function clearSelection() {
+    document.querySelectorAll('.news-checkbox:checked').forEach(cb => {
+      cb.checked = false;
+      cb.closest('.news-card').classList.remove('selected');
+    });
+    updateToolbar();
+  }
+
+  // ─── Carousel generation ─────────────────────────────────────────────────
+  function getSelectedItems() {
+    const items = [];
+    document.querySelectorAll('.news-checkbox:checked').forEach(cb => {
+      const card = cb.closest('.news-card');
+      items.push({
+        title:    card.dataset.title    || '',
+        source:   card.dataset.source   || '',
+        category: card.dataset.category || 'ai',
+        desc:     card.dataset.desc     || '',
+        url:      card.dataset.url      || '',
+        lang:     card.dataset.lang     || 'en'
+      });
+    });
+    return items;
+  }
+
+  function getCategoryClass(cat) {
+    if (cat === 'digital') return 'carousel-slide-digital';
+    if (cat === 'school')  return 'carousel-slide-school';
+    return 'carousel-slide-ai';
+  }
+
+  function getCategoryLabel(cat) {
+    if (cat === 'digital') return 'DIGITALIZATION';
+    if (cat === 'school')  return 'EDUCATION';
+    return 'AI NEWS';
+  }
+
+  function openCarouselModal() {
+    const items = getSelectedItems();
+    if (items.length === 0) {
+      alert('Kryssa i minst en nyhet i listan för att skapa en karusell.');
+      return;
+    }
+    renderCarouselPreview(items);
+    document.getElementById('carouselModal').classList.add('open');
+  }
+
+  function closeCarouselModal() {
+    document.getElementById('carouselModal').classList.remove('open');
+  }
+
+  function renderCarouselPreview(items) {
+    const container = document.getElementById('carousel-preview-container');
+
+    // Cover slide
+    const today = document.querySelector('.topbar-date')?.textContent?.split('·')[0]?.trim() || '';
+    const coverHTML = `
+      <div class="carousel-slide carousel-slide-0" style="grid-column:1/-1; max-width:280px;">
+        <div>
+          <div class="slide-logo">NEWS YOU NEED TO KNOW</div>
+        </div>
+        <div>
+          <div class="slide-title" style="font-size:1.3rem;">Important news about AI, digitalization and education</div>
+        </div>
+        <div>
+          <div class="slide-source">${today}</div>
+          <div class="slide-source" style="margin-top:4px;">Johan Lindström</div>
+          <div class="slide-source" style="margin-top:2px;">choosewise.education</div>
+        </div>
+        <div class="slide-arrow">→</div>
+      </div>`;
+
+    const ctaSlide = `
+      <div class="carousel-slide carousel-slide-0">
+        <div>
+          <div class="slide-logo">JOHAN LINDSTRÖM</div>
+        </div>
+        <div>
+          <div class="slide-title" style="font-size:1.05rem;">Follow me for updates about AI, digitalization and education</div>
+          <a href="https://www.linkedin.com/in/johan-lindström-b290a85" target="_blank" style="display:inline-block;margin-top:0.8rem;background:#2E7DB5;color:#fff;text-decoration:none;padding:8px 14px;border-radius:7px;font-size:0.72rem;font-weight:700;letter-spacing:0.02em;">Follow on LinkedIn →</a>
+        </div>
+        <div>
+          <div class="slide-source">choosewise.education</div>
+        </div>
+      </div>`;
+
+    const slidesHTML = items.map((item, i) => `
+      <div class="carousel-slide ${getCategoryClass(item.category)}">
+        <div>
+          <div class="slide-number">${String(i + 1).padStart(2, '0')} / ${String(items.length).padStart(2, '0')}</div>
+          <div class="slide-category" style="margin-top:6px;">${getCategoryLabel(item.category)}</div>
+        </div>
+        <div class="slide-title">${escapeHtml(item.title)}</div>
+        <div>
+          <div class="slide-source">${escapeHtml(item.source)}</div>
+          <div class="slide-logo" style="margin-top:8px;">JOHAN LINDSTRÖM</div>
+        </div>
+        <div class="slide-arrow">→</div>
+      </div>`).join('');
+
+    container.innerHTML = `<div class="carousel-preview-grid">${coverHTML}${slidesHTML}${ctaSlide}</div>`;
+  }
+
+  // ─── Download carousel as self-contained HTML ────────────────────────────
+  function downloadCarouselHTML() {
+    const items = getSelectedItems();
+    const today = document.title.replace('Omvärldsbevakning — ', '');
+
+    const slideItems = items.map((item, i) => {
+      const linkLabel = item.lang === 'sv' ? 'Mer info' : 'More info';
+      return `
+      <div class="slide ${item.category}">
+        <div class="slide-top">
+          <span class="slide-num">News ${i + 1} / ${items.length}</span>
+          <span class="slide-cat">${getCategoryLabel(item.category)}</span>
+        </div>
+        <div class="slide-title">${escapeHtml(item.title)}</div>
+        ${item.url ? `<div class="slide-more-wrap"><a class="slide-more" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">${linkLabel} — ${escapeHtml(item.source)}</a></div>` : ''}
+        <div class="slide-bottom">
+          <div class="slide-source">${escapeHtml(item.source)}</div>
+          <div class="slide-brand">JOHAN LINDSTRÖM</div>
+        </div>
+        <div class="slide-arrow">→</div>
+      </div>`;
+    }).join('');
+
+    const html = `<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<title>LinkedIn Karusell — ${today}</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#0F1923; color:#fff; padding:2rem; }
+  h1 { color:#8A9BB5; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:1.5rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:12px; }
+  .slide { aspect-ratio:4/5; border-radius:14px; padding:2rem 1.75rem; display:flex; flex-direction:column; justify-content:space-between; position:relative; }
+  .slide-arrow { position:absolute; bottom:1rem; right:1.2rem; color:rgba(255,255,255,0.75); font-size:2.25rem; font-weight:300; line-height:1; }
+  .linkedin-btn { display:inline-block; background:#2E7DB5; color:#fff; text-decoration:none; padding:10px 18px; border-radius:8px; font-size:0.8rem; font-weight:700; margin-top:1rem; }
+  .slide.ai       { background:linear-gradient(145deg,#1B2A4A,#243660); }
+  .slide.digital  { background:linear-gradient(145deg,#1C6499,#2E7DB5); }
+  .slide.school   { background:linear-gradient(145deg,#C96320,#E8792B); }
+  .slide-top { display:flex; justify-content:space-between; align-items:flex-start; gap:1rem; }
+  .slide-num  { font-size:0.7rem; font-weight:800; color:rgba(255,255,255,0.35); letter-spacing:0.1em; }
+  .slide-cat  { font-size:0.85rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:rgba(255,255,255,0.55); text-align:right; }
+  .slide-title { font-size:1.05rem; font-weight:800; line-height:1.3; letter-spacing:-0.02em; color:#fff; }
+  .slide-bottom { }
+  .slide-source { font-size:0.7rem; color:rgba(255,255,255,0.5); }
+  .slide-brand  { font-size:0.7rem; font-weight:800; color:rgba(255,255,255,0.35); text-transform:uppercase; letter-spacing:0.1em; margin-top:6px; }
+  .slide-bottom .slide-brand { margin-top:28px; }
+  .slide-more-wrap { margin:0.6rem 0; }
+  .slide-more   { display:inline-block; background:#2E7DB5; color:#fff; text-decoration:none; padding:10px 18px; border-radius:8px; font-size:0.8rem; font-weight:700; }
+  .slide-more:hover { background:#4A99D1; }
+  .cover { background:linear-gradient(135deg,#1B2A4A,#0D1829); }
+  .cover-title { font-size:1.25rem; font-weight:800; line-height:1.3; letter-spacing:-0.02em; color:#fff; }
+  @media print {
+    @page { size: 216mm 270mm; margin: 0; }
+    body { background:transparent; padding:0; margin:0; width:216mm; }
+    h1 { display:none; }
+    .grid { display:block; padding:0; margin:0; }
+    .slide {
+      width:216mm; height:270mm; aspect-ratio:auto; border-radius:0;
+      padding:22mm 20mm; margin:0;
+      page-break-after:always; break-after:page;
+      page-break-inside:avoid; break-inside:avoid;
+      -webkit-print-color-adjust:exact; print-color-adjust:exact;
+    }
+    .slide:last-child { page-break-after:auto; break-after:auto; }
+    .slide-title { font-size:32pt; line-height:1.25; }
+    .slide-num { font-size:11pt; }
+    .slide-cat { font-size:14pt; }
+    .slide-source { font-size:11pt; }
+    .slide-brand { font-size:11pt; }
+    .slide-bottom .slide-brand { margin-top:40pt; }
+    .slide-arrow { font-size:42pt; bottom:12mm; right:15mm; }
+    .slide-more-wrap { margin:14pt 0; }
+    .slide-more  { font-size:13pt; padding:12pt 20pt; border-radius:10pt; }
+    .cover-title { font-size:38pt; line-height:1.25; }
+    .linkedin-btn { font-size:13pt; padding:16px 32px; border-radius:12px; }
+    .slide-brand:last-of-type { font-size:11pt; }
+  }
+</style>
+</head>
+<body>
+<h1>LinkedIn-karusell · Omvärldsbevakning · ${today}</h1>
+<div class="grid">
+  <div class="slide cover">
+    <div class="slide-brand">NEWS YOU NEED TO KNOW</div>
+    <div class="cover-title">Important news about AI, digitalization and education</div>
+    <div>
+      <div class="slide-source">${today}</div>
+      <div class="slide-brand" style="margin-top:6px;">Johan Lindström</div>
+      <div class="slide-brand" style="margin-top:2px;">choosewise.education</div>
+    </div>
+    <div class="slide-arrow">→</div>
+  </div>
+  ${slideItems}
+  <div class="slide cover">
+    <div class="slide-brand">JOHAN LINDSTRÖM</div>
+    <div class="cover-title">Follow me for updates about AI, digitalization and education</div>
+    <div>
+      <a href="https://www.linkedin.com/in/johan-lindström-b290a85" class="linkedin-btn" target="_blank">Follow on LinkedIn →</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>`;
+
+    const blob = new Blob([html], {type:'text/html;charset=utf-8'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = '20261212_LinkedIn_Karusell.html';
+    a.click();
+  }
+
+  // ─── Download page HTML ──────────────────────────────────────────────────
+  function downloadHTML() {
+    const blob = new Blob([document.documentElement.outerHTML], {type:'text/html;charset=utf-8'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = '20261212_Omvarldsbevakning.html';
+    a.click();
+  }
+
+  // ─── Copy all headlines to clipboard ────────────────────────────────────
+  function copyAllHeadlines() {
+    const lines = [];
+    lines.push('=== OMVÄRLDSBEVAKNING 12 december 2026 ===\n');
+
+    ['ai','digital','school'].forEach(cat => {
+      const section = cat === 'ai' ? 'AI-NYHETER' : cat === 'digital' ? 'DIGITALISERING' : 'SKOLA & UTBILDNING';
+      lines.push(`\n--- ${section} ---`);
+      document.querySelectorAll(`#grid-${cat} .news-card`).forEach(card => {
+        lines.push(`• ${card.dataset.title} (${card.dataset.source})`);
+      });
+    });
+
+    navigator.clipboard.writeText(lines.join('\n'))
+      .then(() => { alert('Rubriker kopierade till urklipp!'); })
+      .catch(() => { alert('Kunde inte kopiera — prova ctrl+A, ctrl+C manuellt.'); });
+  }
+
+  // ─── Utilities ───────────────────────────────────────────────────────────
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+      .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+
+  // Close modal on overlay click
+  document.getElementById('carouselModal').addEventListener('click', function(e) {
+    if (e.target === this) closeCarouselModal();
+  });
+</script>
+
+</body>
+</html>
