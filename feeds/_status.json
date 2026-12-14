@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T16:30:10Z",
+  "updated": "2026-12-14T17:53:15Z",
   "ok": 19,
   "failed": 2,
   "feeds": [
@@ -10,7 +10,7 @@
       "lang": "en",
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
-      "bytes": 888902
+      "bytes": 889475
     },
     {
       "id": "anthropic",
@@ -73,7 +73,7 @@
       "lang": "en",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "bytes": 16737
+      "bytes": 16247
     },
     {
       "id": "huggingface",
@@ -100,7 +100,7 @@
       "lang": "en",
       "url": "https://edsurge.com/articles_rss",
       "ok": true,
-      "bytes": 491695
+      "bytes": 489922
     },
     {
       "id": "classtechtips",
@@ -136,7 +136,7 @@
       "lang": "en",
       "url": "https://www.eschoolnews.com/feed/",
       "ok": true,
-      "bytes": 1953896
+      "bytes": 1952382
     },
     {
       "id": "conversation_edu",
@@ -145,7 +145,7 @@
       "lang": "en",
       "url": "https://theconversation.com/us/education/articles.atom",
       "ok": true,
-      "bytes": 408672
+      "bytes": 408270
     },
     {
       "id": "edtechmagazine",
@@ -154,7 +154,7 @@
       "lang": "en",
       "url": "https://edtechmagazine.com/k12/rss.xml",
       "ok": true,
-      "bytes": 11171
+      "bytes": 11230
     },
     {
       "id": "edufi",
@@ -163,7 +163,7 @@
       "lang": "en",
       "url": "https://www.oph.fi/en/latest.rss",
       "ok": true,
-      "bytes": 18330
+      "bytes": 18622
     },
     {
       "id": "conversation_canada",
@@ -203,7 +203,7 @@
         "undervisning"
       ],
       "ok": true,
-      "bytes": 104261
+      "bytes": 102990
     }
   ]
 }
