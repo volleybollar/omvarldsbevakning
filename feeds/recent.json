@@ -1,12 +1,272 @@
 [
  {
+  "source": "Regeringen",
+  "cat": "skola",
+  "lang": "sv",
+  "title": "Regeringen ger Försvarsmakten uppdrag att fortsätta stödja Ukraina",
+  "url": "https://www.regeringen.se/pressmeddelanden/2026/12/regeringen-ger-forsvarsmakten-uppdrag-att-fortsatta-stodja-ukraina/",
+  "published": "2026-12-18T06:00Z",
+  "age_hours": 4,
+  "summary": "Regeringen har gett Försvarsmakten förnyade uppdrag för det fortsatta militära stödet till Ukraina. Det handlar om att fortsätta materielförsörjningen för det Sverige donerat till Ukraina, och att fortsätta utbildningen av ukrainsk personal under 2027."
+ },
+ {
+  "source": "Hugging Face Blog",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "published": "2026-12-18T05:00Z",
+  "age_hours": 4,
+  "summary": ""
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+  "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "published": "2026-12-18T01:32Z",
+  "age_hours": 7,
+  "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+  "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+  "published": "2026-12-18T01:02Z",
+  "age_hours": 8,
+  "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+  "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "published": "2026-12-17T22:16Z",
+  "age_hours": 10,
+  "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Mercor acknowledges customers paused projects after security incident",
+  "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "published": "2026-12-17T20:58Z",
+  "age_hours": 12,
+  "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  "published": "2026-12-17T20:52Z",
+  "age_hours": 12,
+  "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "published": "2026-12-17T19:55Z",
+  "age_hours": 13,
+  "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Small pipes could be a big business—if Autofac can automate it",
+  "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+  "published": "2026-12-17T19:30Z",
+  "age_hours": 13,
+  "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [&#8230;]"
+ },
+ {
+  "source": "Hugging Face Blog",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "published": "2026-12-17T19:24Z",
+  "age_hours": 13,
+  "summary": ""
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Mistral takes aim at China’s open AI dominance with two new models",
+  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "published": "2026-12-17T18:29Z",
+  "age_hours": 14,
+  "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Lovable now lets you vibe-code native iOS and Android apps",
+  "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+  "published": "2026-12-17T18:09Z",
+  "age_hours": 14,
+  "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Meta’s Muse wants to be the voice of your app",
+  "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+  "published": "2026-12-17T18:00Z",
+  "age_hours": 15,
+  "summary": "The same model powering Muse's voice interactions is now available to developers."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Claude will now let you trigger tasks and write emails by voice",
+  "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  "published": "2026-12-17T18:00Z",
+  "age_hours": 15,
+  "summary": "Claude can also now live translate a conversation with another person"
+ },
+ {
+  "source": "Hugging Face Blog",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "published": "2026-12-17T17:52Z",
+  "age_hours": 15,
+  "summary": ""
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+  "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+  "published": "2026-12-17T17:42Z",
+  "age_hours": 15,
+  "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
+ },
+ {
+  "source": "THE Journal",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "Google Reverses Course on AI Search Controls for K–12 Schools",
+  "url": "https://thejournal.com/articles/2026/12/17/google-reverses-course-on-ai-search-controls-for-k-12-schools.aspx",
+  "published": "2026-12-17T17:37Z",
+  "age_hours": 15,
+  "summary": "Google has announced that it will give K–12 school administrators worldwide the option to disable AI-powered search features without cutting off access to its search engine."
+ },
+ {
+  "source": "OpenAI News",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Global post-election report",
+  "url": "https://openai.com/index/global-post-election-report",
+  "published": "2026-12-17T17:00Z",
+  "age_hours": 16,
+  "summary": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>"
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+  "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+  "published": "2026-12-17T17:00Z",
+  "age_hours": 16,
+  "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
+ },
+ {
+  "source": "The Conversation — Canada Education",
+  "cat": "skola",
+  "lang": "en",
+  "title": "Q&A: A sociologist examines the pleasure and peril of wanting more in our search for well-being",
+  "url": "https://theconversation.com/qanda-a-sociologist-examines-the-pleasure-and-peril-of-wanting-more-in-our-search-for-well-being-297734",
+  "published": "2026-12-17T16:00Z",
+  "age_hours": 17,
+  "summary": "Balancing unlimited desire with our human finiteness is essential for understanding and enjoying life, argues sociologist Kieran Bonner in his new book."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+  "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+  "published": "2026-12-17T15:21Z",
+  "age_hours": 17,
+  "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+ },
+ {
+  "source": "Apple Newsroom",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Watch the 2026 MLS Cup live on Apple TV",
+  "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+  "published": "2026-12-17T14:59Z",
+  "age_hours": 18,
+  "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+  "published": "2026-12-17T14:30Z",
+  "age_hours": 18,
+  "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
+ },
+ {
+  "source": "The Conversation — Education",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "The next great teachers may already be in the classroom – how Colorado is cultivating future instructors",
+  "url": "https://theconversation.com/the-next-great-teachers-may-already-be-in-the-classroom-how-colorado-is-cultivating-future-instructors-282220",
+  "published": "2026-12-17T13:44Z",
+  "age_hours": 19,
+  "summary": "Pathways that make becoming a teacher more accessible may be part of the solution to Colorado’s teacher shortage."
+ },
+ {
+  "source": "EdTech Magazine K-12",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "Virtual Reality Program Trains K–12 Teachers on Immersive Technology",
+  "url": "https://edtechmagazine.com/k12/article/2026/12/virtual-reality-program-trains-k-12-teachers-immersive-technology",
+  "published": "2026-12-17T13:08Z",
+  "age_hours": 15,
+  "summary": "Funded by a grant from Meta’s Los Lunas Data Center, New Mexico State University Global Campus launched \"VR Readiness for K–12 Educators\" in August 2026. The self-paced online courses teach K–12 teachers how to use immersive technologies in the classroom, with lessons on instructional design, implementation and real-world applications that support student engagement and learning. “We want educator"
+ },
+ {
+  "source": "eSchool News",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "Student use of AI for homework rises–as do concerns about critical thinking skills",
+  "url": "https://www.eschoolnews.com/digital-learning/2026/12/17/student-use-ai-learning-skills/",
+  "published": "2026-12-17T10:00Z",
+  "age_hours": 23,
+  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/03/students-AI-learning.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"Students are clearly embracing AI as a learning tool, but they’re also conflicted about what it means for their own learning.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https"
+ },
+ {
   "source": "TechCrunch AI",
   "cat": "ai",
   "lang": "en",
   "title": "How Higgsfield built a fast-growing business around AI video",
   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
   "published": "2026-12-17T04:53Z",
-  "age_hours": 4,
+  "age_hours": 28,
   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
  },
  {
@@ -16,7 +276,7 @@
   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
   "published": "2026-12-17T01:09Z",
-  "age_hours": 8,
+  "age_hours": 32,
   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
  },
  {
@@ -26,8 +286,58 @@
   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
   "published": "2026-12-17T00:21Z",
-  "age_hours": 8,
+  "age_hours": 32,
   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
+ },
+ {
+  "source": "Anthropic News",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Introducing Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures",
+  "published": "2026-12-17T00:00Z",
+  "age_hours": 33,
+  "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them."
+ },
+ {
+  "source": "EdSurge",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
+  "url": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
+  "published": "2026-12-17T00:00Z",
+  "age_hours": 33,
+  "summary": "Assignments that stretch student thinking must change at the pace of technology."
+ },
+ {
+  "source": "Hugging Face Blog",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "published": "2026-12-17T00:00Z",
+  "age_hours": 33,
+  "summary": ""
+ },
+ {
+  "source": "Hugging Face Blog",
+  "cat": "ai",
+  "lang": "en",
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "url": "https://huggingface.co/blog/smolswarm",
+  "published": "2026-12-17T00:00Z",
+  "age_hours": 33,
+  "summary": ""
+ },
+ {
+  "source": "OpenAI News",
+  "cat": "ai",
+  "lang": "en",
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "url": "https://openai.com/business/customer-stories/perfectted",
+  "published": "2026-12-17T00:00Z",
+  "age_hours": 33,
+  "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>"
  },
  {
   "source": "TechCrunch AI",
@@ -36,7 +346,7 @@
   "title": "Google launches Titanium, its first dedicated frontier cyber model",
   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
   "published": "2026-12-16T22:01Z",
-  "age_hours": 11,
+  "age_hours": 35,
   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
  },
  {
@@ -46,38 +356,8 @@
   "title": "State AGs say they don’t need new laws to rein in frontier AI",
   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
   "published": "2026-12-16T20:48Z",
-  "age_hours": 12,
+  "age_hours": 36,
   "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "The unfolding Jensen Huang scandal: a timeline",
-  "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-  "published": "2026-12-16T20:40Z",
-  "age_hours": 12,
-  "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Muse arrives on Meta AI glasses in the US",
-  "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-  "published": "2026-12-16T20:38Z",
-  "age_hours": 12,
-  "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
- },
- {
-  "source": "Google DeepMind Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-  "published": "2026-12-16T20:03Z",
-  "age_hours": 13,
-  "summary": ""
  },
  {
   "source": "The Conversation — Canada Education",
@@ -86,68 +366,8 @@
   "title": "When it comes to hiring Indigenous faculty at Canadian universities, one word doesn’t fit all",
   "url": "https://theconversation.com/when-it-comes-to-hiring-indigenous-faculty-at-canadian-universities-one-word-doesnt-fit-all-298095",
   "published": "2026-12-16T19:31Z",
-  "age_hours": 13,
+  "age_hours": 37,
   "summary": "Universities created Indigenous identity policies in the name of reconciliation. But if they don’t prioritize scholars from Canada, they fall short of that goal."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-  "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-  "published": "2026-12-16T19:13Z",
-  "age_hours": 14,
-  "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-  "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-  "published": "2026-12-16T18:00Z",
-  "age_hours": 15,
-  "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-  "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-  "published": "2026-12-16T17:39Z",
-  "age_hours": 15,
-  "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
- },
- {
-  "source": "Google DeepMind Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Advancing frontier cyber defense with Gemini Titanium",
-  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-  "published": "2026-12-16T16:00Z",
-  "age_hours": 17,
-  "summary": ""
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-  "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-  "published": "2026-12-16T15:54Z",
-  "age_hours": 17,
-  "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-  "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-  "published": "2026-12-16T15:34Z",
-  "age_hours": 17,
-  "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
  },
  {
   "source": "Skolledaren",
@@ -156,7 +376,7 @@
   "title": "Skolchefer: Så arbetar vi med reformerna just nu",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/skolchefer-sa-arbetar-vi-med-reformerna-just-nu/",
   "published": "2026-12-16T15:18Z",
-  "age_hours": 18,
+  "age_hours": 42,
   "summary": "Här svarar tre skolchefer på hur deras organisation arbetar med de många reformerna på skolområdet just nu."
  },
  {
@@ -166,18 +386,8 @@
   "title": "Micron and Apple expand partnership with American-made memory",
   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
   "published": "2026-12-16T14:15Z",
-  "age_hours": 18,
+  "age_hours": 42,
   "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-  "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-  "published": "2026-12-16T14:00Z",
-  "age_hours": 19,
-  "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
  },
  {
   "source": "Apple Newsroom",
@@ -186,7 +396,7 @@
   "title": "Apple Home Collection available starting today",
   "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
   "published": "2026-12-16T13:59Z",
-  "age_hours": 19,
+  "age_hours": 43,
   "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase."
  },
  {
@@ -196,7 +406,7 @@
   "title": "Jingle all the way to school? When it comes to Christmas and other holidays, schools walk a fine line",
   "url": "https://theconversation.com/jingle-all-the-way-to-school-when-it-comes-to-christmas-and-other-holidays-schools-walk-a-fine-line-299172",
   "published": "2026-12-16T13:42Z",
-  "age_hours": 19,
+  "age_hours": 43,
   "summary": "Public schools cannot promote or discourage religious beliefs or lead religious observances. But it gets murkier when it comes to activities outside of the formal curriculum."
  },
  {
@@ -206,7 +416,7 @@
   "title": "3 Websites to Make a Virtual Museum With Students",
   "url": "https://classtechtips.com/2026/12/16/virtual-museum-with-students/",
   "published": "2026-12-16T13:05Z",
-  "age_hours": 20,
+  "age_hours": 44,
   "summary": "<p>Explore websites to make a virtual museum with students, plus template ideas, and grade level and rubric tips for your next unit showcase.</p> <p>The post <a href=\"https://classtechtips.com/2026/12/16/virtual-museum-with-students/\">3 Websites to Make a Virtual Museum With Students</a> appeared first on <a href=\"https://classtechtips.com\">Class Tech Tips</a>.</p>"
  },
  {
@@ -216,7 +426,7 @@
   "title": "Hugging Face Memo Series",
   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
   "published": "2026-12-16T12:20Z",
-  "age_hours": 20,
+  "age_hours": 44,
   "summary": ""
  },
  {
@@ -226,7 +436,7 @@
   "title": "School Safety Planning: Moving From Compliance to Culture",
   "url": "https://edtechmagazine.com/k12/article/2026/12/school-safety-planning-moving-compliance-culture",
   "published": "2026-12-16T11:48Z",
-  "age_hours": 16,
+  "age_hours": 40,
   "summary": "Key Takeaways Train students and staff never to prop doors open. Start with an honest security assessment and compare notes with peers. Form a safety committee with parents, law enforcement, students and teachers. Build a threat assessment process for concerning student behavior."
  },
  {
@@ -236,7 +446,7 @@
   "title": "Krönika: Aldrig har den etiska kompassen varit viktigare",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/kronika-aldrig-har-den-etiska-kompassen-varit-viktigare/",
   "published": "2026-12-16T11:33Z",
-  "age_hours": 22,
+  "age_hours": 46,
   "summary": "Jag vill stå för en skola som präglas av värme, trygga tillitsfulla relationer och fokus på kunskap – inte hårdare krav, mer regler, utanförskap och en tydlig uppdelning i ett vi och dem, skriver rektor Linda Forssén."
  },
  {
@@ -246,18 +456,8 @@
   "title": "What schools need to know about accessibility compliance",
   "url": "https://www.eschoolnews.com/educational-leadership/2026/12/16/what-schools-need-to-know-about-accessibility-compliance/",
   "published": "2026-12-16T10:00Z",
-  "age_hours": 23,
-  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/04/accessibility-compliance.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"Accessibility compliance ensures students, parents, and community members with disabilities can properly and effectively access content.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high"
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-  "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-  "published": "2026-12-16T03:42Z",
-  "age_hours": 29,
-  "summary": "The Muse app will be available only on iOS in India at launch."
+  "age_hours": 47,
+  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/04/accessibility-compliance.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"Accessibility compliance ensures students, parents, and community members with disabilities can properly and effectively access content.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" srcset=\"https://www"
  },
  {
   "source": "Anthropic News",
@@ -266,18 +466,8 @@
   "title": "Advancing the Model Hardware Standard with Arm",
   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
   "published": "2026-12-16T00:00Z",
-  "age_hours": 33,
+  "age_hours": 57,
   "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
- },
- {
-  "source": "EdSurge",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
-  "url": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
-  "published": "2026-12-16T00:00Z",
-  "age_hours": 33,
-  "summary": "Preparing students for an AI-driven future requires prioritizing connection and community over metrics and proficiency."
  },
  {
   "source": "EdSurge",
@@ -286,7 +476,7 @@
   "title": "New Research Reveals What It Really Takes to Reach Students and Families",
   "url": "https://www.edsurge.com/news/new-research-reveals-what-it-really-takes-to-reach-students-and-families",
   "published": "2026-12-16T00:00Z",
-  "age_hours": 33,
+  "age_hours": 57,
   "summary": "Two conversations about the latest education research and the difference between sending something and making a real connection."
  },
  {
@@ -296,8 +486,18 @@
   "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
   "url": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
   "published": "2026-12-16T00:00Z",
-  "age_hours": 33,
+  "age_hours": 57,
   "summary": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ..."
+ },
+ {
+  "source": "EdSurge",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+  "url": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+  "published": "2026-12-16T00:00Z",
+  "age_hours": 57,
+  "summary": "Preparing students for an AI-driven future requires prioritizing connection and community over metrics and proficiency."
  },
  {
   "source": "Hugging Face Blog",
@@ -306,7 +506,7 @@
   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
   "url": "https://huggingface.co/blog/tokenizers-v1-release",
   "published": "2026-12-16T00:00Z",
-  "age_hours": 33,
+  "age_hours": 57,
   "summary": ""
  },
  {
@@ -316,7 +516,7 @@
   "title": "How Deutsche Telekom turns conversation into connection",
   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
   "published": "2026-12-16T00:00Z",
-  "age_hours": 33,
+  "age_hours": 57,
   "summary": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>"
  },
  {
@@ -326,68 +526,8 @@
   "title": "How Brex is testing Daybreak to speed up security reviews",
   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
   "published": "2026-12-16T00:00Z",
-  "age_hours": 33,
+  "age_hours": 57,
   "summary": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>"
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-  "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-  "published": "2026-12-15T23:48Z",
-  "age_hours": 33,
-  "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-  "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-  "published": "2026-12-15T23:35Z",
-  "age_hours": 33,
-  "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-  "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-  "published": "2026-12-15T21:34Z",
-  "age_hours": 35,
-  "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "A new kind of cyberattack is targeting coding agents",
-  "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-  "published": "2026-12-15T20:49Z",
-  "age_hours": 36,
-  "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Will a cuter robot get physical AI into homes faster?",
-  "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-  "published": "2026-12-15T20:28Z",
-  "age_hours": 36,
-  "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "AI agents are running into a busywork problem",
-  "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-  "published": "2026-12-15T19:48Z",
-  "age_hours": 37,
-  "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
  },
  {
   "source": "THE Journal",
@@ -396,38 +536,8 @@
   "title": "New CSA Framework Puts Identity, Policy Enforcement, and Human Oversight at the Center of AI Agent Security",
   "url": "https://thejournal.com/articles/2026/12/15/new-csa-framework-puts-identity-policy-enforcement-and-human-oversight-at-the-center.aspx",
   "published": "2026-12-15T18:19Z",
-  "age_hours": 38,
+  "age_hours": 62,
   "summary": "The Cloud Security Alliance (CSA) has released a new framework for securing enterprise AI agents, outlining the controls organizations need to manage autonomous actions, enforce security policies and maintain oversight throughout the agent lifecycle."
- },
- {
-  "source": "Google DeepMind Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Lyria 4: Evolving music generation into co-production",
-  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-  "published": "2026-12-15T18:01Z",
-  "age_hours": 39,
-  "summary": ""
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-  "published": "2026-12-15T18:00Z",
-  "age_hours": 39,
-  "summary": ""
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Dynamic Weird Machine Programming",
-  "url": "https://openai.com/index/dynamic-weird-machine-programming",
-  "published": "2026-12-15T18:00Z",
-  "age_hours": 39,
-  "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>"
  },
  {
   "source": "OpenAI News",
@@ -436,18 +546,18 @@
   "title": "The judgement bubble",
   "url": "https://openai.com/index/the-judgement-bubble",
   "published": "2026-12-15T18:00Z",
-  "age_hours": 39,
+  "age_hours": 63,
   "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>"
  },
  {
-  "source": "Google DeepMind Blog",
+  "source": "OpenAI News",
   "cat": "ai",
   "lang": "en",
-  "title": "How Gemini 4 is helping scientists accelerate their research",
-  "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-  "published": "2026-12-15T17:53Z",
-  "age_hours": 39,
-  "summary": ""
+  "title": "Dynamic Weird Machine Programming",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "published": "2026-12-15T18:00Z",
+  "age_hours": 63,
+  "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>"
  },
  {
   "source": "Hugging Face Blog",
@@ -456,7 +566,7 @@
   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
   "published": "2026-12-15T15:47Z",
-  "age_hours": 41,
+  "age_hours": 65,
   "summary": ""
  },
  {
@@ -466,7 +576,7 @@
   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
   "published": "2026-12-15T15:13Z",
-  "age_hours": 42,
+  "age_hours": 65,
   "summary": ""
  },
  {
@@ -476,7 +586,7 @@
   "title": "Apple Music introduces Selfie Sing",
   "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
   "published": "2026-12-15T14:59Z",
-  "age_hours": 42,
+  "age_hours": 66,
   "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends."
  },
  {
@@ -486,7 +596,7 @@
   "title": "Apple begins Mac mini final assembly in Houston",
   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
   "published": "2026-12-15T12:00Z",
-  "age_hours": 45,
+  "age_hours": 69,
   "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week."
  },
  {
@@ -496,7 +606,7 @@
   "title": "Rapporter visar brister i elevers tillgång till skolbibliotek",
   "url": "https://www.regeringen.se/pressmeddelanden/2026/12/rapporter-visar-brister-i-elevers-tillgang-till-skolbibliotek/",
   "published": "2026-12-15T11:45Z",
-  "age_hours": 46,
+  "age_hours": 70,
   "summary": "Bemannade och välutrustade skolbibliotek kan spela en viktig roll för att främja både läsintresset och läsförmågan. Därför har skollagen ändrats så att det är tydligt att alla elever har rätt till ett bemannat skolbibliotek. Nu visar granskningar från Skolinspektionen och Skolverket att många skolor trots det har brister när det gäller tillgång till skolbibliotek."
  },
  {
@@ -506,7 +616,7 @@
   "title": "Why Elementary Science Gets Squeezed Out and What to Do About It with Dr. Karyn Allee – Easy EdTech Podcast 401",
   "url": "https://classtechtips.com/2026/12/15/elementary-science-401/",
   "published": "2026-12-15T10:00Z",
-  "age_hours": 47,
+  "age_hours": 71,
   "summary": "<p>Bring hands-on elementary science into ELA and math with playful lesson ideas and tips from Dr. Karyn Allee on when to use digital tools.</p> <p>The post <a href=\"https://classtechtips.com/2026/12/15/elementary-science-401/\">Why Elementary Science Gets Squeezed Out and What to Do About It with Dr. Karyn Allee &#8211; Easy EdTech Podcast 401</a> appeared first on <a href=\"https://classtechtips.c"
  },
  {
@@ -516,227 +626,7 @@
   "title": "How to engage K-12 families over the summer",
   "url": "https://www.eschoolnews.com/educational-leadership/2026/12/15/how-to-engage-k-12-families-over-the-summer/",
   "published": "2026-12-15T10:00Z",
-  "age_hours": 47,
-  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/06/school-communications.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"The school communications calendar between May and September is a single arc, and districts that use this window well have a genuine head start.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" srcset=\"https:"
- },
- {
-  "source": "Google DeepMind Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Gemini Decision 2: A frontier decision model",
-  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-  "published": "2026-12-15T09:55Z",
-  "age_hours": 47,
-  "summary": ""
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "How Meesho lets AI clear low-risk pull requests",
-  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-  "published": "2026-12-15T08:00Z",
-  "age_hours": 49,
-  "summary": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>"
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "AI use is accelerating. So is the gap between companies.",
-  "url": "https://openai.com/index/enterprise-ai-in-2027",
-  "published": "2026-12-15T06:00Z",
-  "age_hours": 51,
-  "summary": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>"
- },
- {
-  "source": "Anthropic News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-  "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-  "published": "2026-12-15T00:00Z",
-  "age_hours": 57,
-  "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
- },
- {
-  "source": "Anthropic News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-  "published": "2026-12-15T00:00Z",
-  "age_hours": 57,
-  "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
- },
- {
-  "source": "EdSurge",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Phone Bans Bring New Edtech Challenge for Administrators: What’s the Best Way to Enforce the Rules?",
-  "url": "https://www.edsurge.com/news/phone-bans-bring-new-edtech-challenge-for-administrators-whats-the-best-way-to-enforce-the-rules",
-  "published": "2026-12-15T00:00Z",
-  "age_hours": 57,
-  "summary": "Geofencing apps, signal-blocking bags and smart lockers promise ease, but most schools rely on cheaper, tech-free solutions."
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-  "url": "https://huggingface.co/blog/diffusersjs",
-  "published": "2026-12-15T00:00Z",
-  "age_hours": 57,
-  "summary": ""
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-  "url": "https://huggingface.co/blog/phonon-small",
-  "published": "2026-12-15T00:00Z",
-  "age_hours": 57,
-  "summary": ""
- },
- {
-  "source": "THE Journal",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Call for Speakers Open for Tech Tactics in Education Spring 2027",
-  "url": "https://thejournal.com/articles/2026/12/14/call-for-speakers-open-for-tech-tactics-in-education-fall-2027.aspx",
-  "published": "2026-12-14T23:00Z",
-  "age_hours": 58,
-  "summary": "The virtual conference from the producers of Campus Technology and THE Journal will return on May 4, 2027, with a focus on emerging trends in with a focus on emerging trends in AI, cybersecurity, and more."
- },
- {
-  "source": "The Conversation — Education",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Trump administration’s crackdown on American Bar Association is about more than law school standards",
-  "url": "https://theconversation.com/trump-administrations-crackdown-on-american-bar-association-is-about-more-than-law-school-standards-299125",
-  "published": "2026-12-14T22:03Z",
-  "age_hours": 59,
-  "summary": "The Trump administration is not the first to question the American Bar Association’s accreditation practices, though it is the first to end its accreditation role."
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-  "url": "https://openai.com/index/norad-tracks-santa-2026",
-  "published": "2026-12-14T20:00Z",
-  "age_hours": 61,
-  "summary": "<p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>"
- },
- {
-  "source": "Apple Newsroom",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
-  "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-  "published": "2026-12-14T18:17Z",
-  "age_hours": 62,
-  "summary": "Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages."
- },
- {
-  "source": "Apple Newsroom",
-  "cat": "ai",
-  "lang": "en",
-  "title": "10 things to try with Siri AI",
-  "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
-  "published": "2026-12-14T18:16Z",
-  "age_hours": 62,
-  "summary": "With the 27.3 software updates available today, Siri AI becomes even more helpful, making it easier than ever to get things done across Apple products."
- },
- {
-  "source": "Apple Newsroom",
-  "cat": "ai",
-  "lang": "en",
-  "title": "The redesigned Apple Health app is now available",
-  "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
-  "published": "2026-12-14T18:16Z",
-  "age_hours": 62,
-  "summary": "New health and fitness features and experiences are available today with iOS 27.3 and iPadOS 27.3 to support users throughout 2027 and beyond."
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Meet Skydive",
-  "url": "https://openai.com/index/meet-skydive",
-  "published": "2026-12-14T18:00Z",
-  "age_hours": 63,
-  "summary": "<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>"
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Is insurance the answer?",
-  "url": "https://openai.com/index/is-insurance-the-answer",
-  "published": "2026-12-14T18:00Z",
-  "age_hours": 63,
-  "summary": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>"
- },
- {
-  "source": "Regeringen",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "En europeisk yrkesutbildningsstrategi",
-  "url": "https://www.regeringen.se/faktapromemoria/2026/12/202627fpm27/",
-  "published": "2026-12-14T16:05Z",
-  "age_hours": 66,
-  "summary": "Faktapromemoria gällande Europeiska kommissionens meddelande om en europeisk yrkesutbildningsstrategi, COM(2026) 805."
- },
- {
-  "source": "Regeringen",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Meddelande om starkare utbildningsgrunder för alla i AI-eran",
-  "url": "https://www.regeringen.se/faktapromemoria/2026/12/202627fpm26/",
-  "published": "2026-12-14T15:31Z",
-  "age_hours": 66,
-  "summary": "Faktapromemoria gällande Europeiska kommissionens meddelande om starkare utbildningsgrunder för alla i AI-eran och rådsrekommendationer om grundläggande färdigheter och att stärka läraryrkets attraktivitet, COM(2026) 770, 785, 795."
- },
- {
-  "source": "The Conversation — Education",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "New federal school choice tax credit takes effect in 2027 – what parents should know",
-  "url": "https://theconversation.com/new-federal-school-choice-tax-credit-takes-effect-in-2027-what-parents-should-know-298568",
-  "published": "2026-12-14T13:45Z",
-  "age_hours": 67,
-  "summary": "This initiative marks the first time the federal government has created a nationwide tax credit plan to channel public tax dollars toward private and religious K–12 tuition."
- },
- {
-  "source": "EdTech Magazine K-12",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "How K–12 Districts Can Master High-Density Wi-Fi Deployment for Modern Learning",
-  "url": "https://edtechmagazine.com/k12/article/2026/12/how-k-12-districts-can-master-high-density-wi-fi-deployment-modern-learning-perfcon",
-  "published": "2026-12-14T12:29Z",
-  "age_hours": 63,
-  "summary": "In modern K–12 schools, network infrastructure is supporting more than just student laptops. Online assessments, cloud-based learning platforms, interactive displays, security cameras and connected building systems all compete for the same wireless capacity. When classrooms fill up or testing periods begin, that demand on network resources can expose weaknesses that may not be apparent during quie"
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Preserving human understanding in the age of superintelligence",
-  "url": "https://openai.com/index/preserving-human-understanding",
-  "published": "2026-12-14T12:00Z",
-  "age_hours": 69,
-  "summary": "<p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>"
- },
- {
-  "source": "eSchool News",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "6 CTE trends to track",
-  "url": "https://www.eschoolnews.com/innovative-teaching/2026/12/14/6-cte-trends-to-track/",
-  "published": "2026-12-14T10:00Z",
   "age_hours": 71,
-  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/02/CTE-students.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"States and employers are increasingly integrating CTE into broader workforce and talent development strategies.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" loading=\"lazy\" srcset=\"https://www.eschoolnews.com/files"
+  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/06/school-communications.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"The school communications calendar between May and September is a single arc, and districts that use this window well have a genuine head start.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" loading=\"lazy\""
  }
 ]
