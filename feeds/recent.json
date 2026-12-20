@@ -3,10 +3,30 @@
   "source": "TechCrunch AI",
   "cat": "ai",
   "lang": "en",
+  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+  "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "published": "2026-12-19T20:43Z",
+  "age_hours": 12,
+  "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+  "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "published": "2026-12-19T20:05Z",
+  "age_hours": 13,
+  "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
   "published": "2026-12-18T23:43Z",
-  "age_hours": 9,
+  "age_hours": 33,
   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
  },
  {
@@ -16,7 +36,7 @@
   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
   "published": "2026-12-18T22:19Z",
-  "age_hours": 10,
+  "age_hours": 34,
   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
  },
  {
@@ -26,7 +46,7 @@
   "title": "Finnish National Agency for Education to end support for Finnish language and culture teaching at universities abroad due to budget cuts",
   "url": "https://www.oph.fi/en/news/2026/finnish-national-agency-education-end-support-finnish-language-and-culture-teaching",
   "published": "2026-12-18T20:52Z",
-  "age_hours": 14,
+  "age_hours": 38,
   "summary": "The Finnish National Agency for Education (EDUFI) will end its long-standing support for Finnish language and culture teaching at universities abroad at the beginning of 2027. The decision is part of the Finnish government's public spending cuts."
  },
  {
@@ -36,7 +56,7 @@
   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
   "published": "2026-12-18T20:48Z",
-  "age_hours": 12,
+  "age_hours": 36,
   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
  },
  {
@@ -46,7 +66,7 @@
   "title": "OpenAI adds live video chat to ChatGPT",
   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
   "published": "2026-12-18T16:00Z",
-  "age_hours": 16,
+  "age_hours": 41,
   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
  },
  {
@@ -56,7 +76,7 @@
   "title": "Kraven inför avtalsrörelsen 2027: ”Måste synas i lönekuvertet”",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/kraven-infor-avtalsrorelsen-2027-maste-synas-i-lonekuvertet/",
   "published": "2026-12-18T14:00Z",
-  "age_hours": 19,
+  "age_hours": 44,
   "summary": "En bättre löneprocess och löneutveckling, stärkta förutsättningar för ledarskapet, karriär- och kompetensutveckling och arbetsvillkor som gör skolledartjänsterna attraktiva. Det är några av de viktigaste krav som Sveriges Skolledare ställer inför avtalsrörelsen 2027."
  },
  {
@@ -66,7 +86,7 @@
   "title": "Ny rapport: Så påverkas rektorer av anmälningsskyldigheten",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/ny-rapport-sa-paverkas-rektorer-av-anmalningsskyldigheten/",
   "published": "2026-12-18T13:58Z",
-  "age_hours": 19,
+  "age_hours": 44,
   "summary": "Varannan rektor uppger att det har förekommit minst ett misstänkt brott under läsåret 2025/26 på deras skola, visar en studie från Skolverket. 27 procent av rektorerna har anmält samtliga brott, vanligast är anmälningar i gymnasiet och högstadiet. Men fyra av tio rektorer har inte fått någon återkoppling på sina polisanmälningar."
  },
  {
@@ -76,7 +96,7 @@
   "title": "AI can help humanity – but not without the humanities",
   "url": "https://theconversation.com/ai-can-help-humanity-but-not-without-the-humanities-295536",
   "published": "2026-12-18T13:31Z",
-  "age_hours": 19,
+  "age_hours": 43,
   "summary": "Cicero, the Roman statesman who defined ‘the humanities,’ couldn’t have foreseen AI. But it’s made the liberal arts even more important."
  },
  {
@@ -86,7 +106,7 @@
   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
   "url": "https://openai.com/index/human-oversight-of-ai-research",
   "published": "2026-12-18T11:30Z",
-  "age_hours": 21,
+  "age_hours": 45,
   "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>"
  },
  {
@@ -96,7 +116,7 @@
   "title": "Läroplanskritiken: ”Rektorns roll blir otydlig”",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/laroplanskritiken-rektorns-roll-blir-otydlig/",
   "published": "2026-12-18T10:47Z",
-  "age_hours": 23,
+  "age_hours": 47,
   "summary": "Tydliga formuleringar kring rektors pedagogiska ledarskap saknas i det nya förslaget till läro- och kursplaner. – Det riskerar att reducera rektorns roll till att bara vara den som skapar förutsättningarna för det pedagogiska arbetet, säger Henrik Carnhede, andre vice ordförande för Sveriges Skolledare."
  },
  {
@@ -106,7 +126,7 @@
   "title": "Working memory, cognitive load, and the conditions for learning",
   "url": "https://www.eschoolnews.com/innovative-teaching/2026/12/18/working-memory-cognitive-load-and-the-conditions-for-learning/",
   "published": "2026-12-18T10:00Z",
-  "age_hours": 22,
+  "age_hours": 47,
   "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/10/cognitive-load-students.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"Is a given tool is reducing cognitive load, removing barriers, and protecting the relationship between the teacher and the students?\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" src"
  },
  {
@@ -116,7 +136,7 @@
   "title": "How we built Intelligent UI in ChatGPT",
   "url": "https://openai.com/index/how-we-built-intelligent-ui",
   "published": "2026-12-18T08:00Z",
-  "age_hours": 24,
+  "age_hours": 49,
   "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>"
  },
  {
@@ -126,7 +146,7 @@
   "title": "Introducing GPT-Live-1.2 with full-duplex video",
   "url": "https://openai.com/index/introducing-gpt-live-1-2",
   "published": "2026-12-18T08:00Z",
-  "age_hours": 24,
+  "age_hours": 49,
   "summary": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>"
  },
  {
@@ -136,7 +156,7 @@
   "title": "Regeringen ger Försvarsmakten uppdrag att fortsätta stödja Ukraina",
   "url": "https://www.regeringen.se/pressmeddelanden/2026/12/regeringen-ger-forsvarsmakten-uppdrag-att-fortsatta-stodja-ukraina/",
   "published": "2026-12-18T06:00Z",
-  "age_hours": 27,
+  "age_hours": 52,
   "summary": "Regeringen har gett Försvarsmakten förnyade uppdrag för det fortsatta militära stödet till Ukraina. Det handlar om att fortsätta materielförsörjningen för det Sverige donerat till Ukraina, och att fortsätta utbildningen av ukrainsk personal under 2027."
  },
  {
@@ -146,7 +166,7 @@
   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
   "published": "2026-12-18T05:00Z",
-  "age_hours": 27,
+  "age_hours": 52,
   "summary": ""
  },
  {
@@ -156,7 +176,7 @@
   "title": "Thinking Machines launches its real-time AI model in limited preview",
   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
   "published": "2026-12-18T01:32Z",
-  "age_hours": 31,
+  "age_hours": 55,
   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
  },
  {
@@ -166,7 +186,7 @@
   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
   "published": "2026-12-18T01:02Z",
-  "age_hours": 31,
+  "age_hours": 56,
   "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
  },
  {
@@ -176,7 +196,7 @@
   "title": "Expanding our safeguards on AI research",
   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "published": "2026-12-18T00:00Z",
-  "age_hours": 32,
+  "age_hours": 57,
   "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
  },
  {
@@ -186,7 +206,7 @@
   "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
   "url": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
   "published": "2026-12-18T00:00Z",
-  "age_hours": 32,
+  "age_hours": 57,
   "summary": ""
  },
  {
@@ -196,7 +216,7 @@
   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
   "published": "2026-12-18T00:00Z",
-  "age_hours": 32,
+  "age_hours": 57,
   "summary": ""
  },
  {
@@ -206,7 +226,7 @@
   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
   "published": "2026-12-18T00:00Z",
-  "age_hours": 32,
+  "age_hours": 57,
   "summary": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>"
  },
  {
@@ -216,7 +236,7 @@
   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
   "url": "https://openai.com/business/customer-stories/qodo",
   "published": "2026-12-18T00:00Z",
-  "age_hours": 32,
+  "age_hours": 57,
   "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
  },
  {
@@ -226,7 +246,7 @@
   "title": "Market beyond your means",
   "url": "https://openai.com/index/market-beyond-your-means",
   "published": "2026-12-18T00:00Z",
-  "age_hours": 32,
+  "age_hours": 57,
   "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>"
  },
  {
@@ -236,7 +256,7 @@
   "title": "From better models to faster inference with Etched",
   "url": "https://openai.com/index/faster-inference-with-etched",
   "published": "2026-12-18T00:00Z",
-  "age_hours": 32,
+  "age_hours": 57,
   "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>"
  },
  {
@@ -246,7 +266,7 @@
   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
   "published": "2026-12-17T22:16Z",
-  "age_hours": 34,
+  "age_hours": 58,
   "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
  },
  {
@@ -256,7 +276,7 @@
   "title": "Mercor acknowledges customers paused projects after security incident",
   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
   "published": "2026-12-17T20:58Z",
-  "age_hours": 35,
+  "age_hours": 60,
   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
  },
  {
@@ -266,7 +286,7 @@
   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
   "published": "2026-12-17T20:52Z",
-  "age_hours": 36,
+  "age_hours": 60,
   "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
  },
  {
@@ -276,7 +296,7 @@
   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
   "published": "2026-12-17T19:55Z",
-  "age_hours": 36,
+  "age_hours": 61,
   "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
  },
  {
@@ -286,7 +306,7 @@
   "title": "Small pipes could be a big business — if Autofac can automate it",
   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
   "published": "2026-12-17T19:30Z",
-  "age_hours": 37,
+  "age_hours": 61,
   "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical [&#8230;]"
  },
  {
@@ -296,7 +316,7 @@
   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
   "published": "2026-12-17T19:24Z",
-  "age_hours": 37,
+  "age_hours": 61,
   "summary": ""
  },
  {
@@ -306,7 +326,7 @@
   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
   "published": "2026-12-17T18:29Z",
-  "age_hours": 38,
+  "age_hours": 62,
   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
  },
  {
@@ -316,7 +336,7 @@
   "title": "Lovable now lets you vibe-code native iOS and Android apps",
   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
   "published": "2026-12-17T18:09Z",
-  "age_hours": 38,
+  "age_hours": 62,
   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
  },
  {
@@ -326,7 +346,7 @@
   "title": "Meta’s Muse wants to be the voice of your app",
   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
   "published": "2026-12-17T18:00Z",
-  "age_hours": 38,
+  "age_hours": 63,
   "summary": "The same model powering Muse's voice interactions is now available to developers."
  },
  {
@@ -336,7 +356,7 @@
   "title": "Claude will now let you trigger tasks and write emails by voice",
   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
   "published": "2026-12-17T18:00Z",
-  "age_hours": 38,
+  "age_hours": 63,
   "summary": "Claude can also now live translate a conversation with another person."
  },
  {
@@ -346,7 +366,7 @@
   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
   "published": "2026-12-17T17:52Z",
-  "age_hours": 39,
+  "age_hours": 63,
   "summary": ""
  },
  {
@@ -356,7 +376,7 @@
   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
   "published": "2026-12-17T17:42Z",
-  "age_hours": 39,
+  "age_hours": 63,
   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
  },
  {
@@ -366,7 +386,7 @@
   "title": "Google Reverses Course on AI Search Controls for K–12 Schools",
   "url": "https://thejournal.com/articles/2026/12/17/google-reverses-course-on-ai-search-controls-for-k-12-schools.aspx",
   "published": "2026-12-17T17:37Z",
-  "age_hours": 39,
+  "age_hours": 63,
   "summary": "Google has announced that it will give K–12 school administrators worldwide the option to disable AI-powered search features without cutting off access to its search engine."
  },
  {
@@ -376,7 +396,7 @@
   "title": "Global post-election report",
   "url": "https://openai.com/index/global-post-election-report",
   "published": "2026-12-17T17:00Z",
-  "age_hours": 39,
+  "age_hours": 64,
   "summary": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>"
  },
  {
@@ -386,7 +406,7 @@
   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
   "published": "2026-12-17T17:00Z",
-  "age_hours": 39,
+  "age_hours": 64,
   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
  },
  {
@@ -396,7 +416,7 @@
   "title": "Q&A: A sociologist examines the pleasure and peril of wanting more in our search for well-being",
   "url": "https://theconversation.com/qanda-a-sociologist-examines-the-pleasure-and-peril-of-wanting-more-in-our-search-for-well-being-297734",
   "published": "2026-12-17T16:00Z",
-  "age_hours": 40,
+  "age_hours": 65,
   "summary": "Balancing unlimited desire with our human finiteness is essential for understanding and enjoying life, argues sociologist Kieran Bonner in his new book."
  },
  {
@@ -406,7 +426,7 @@
   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
   "published": "2026-12-17T15:21Z",
-  "age_hours": 41,
+  "age_hours": 65,
   "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
  },
  {
@@ -416,18 +436,8 @@
   "title": "Watch the 2026 MLS Cup live on Apple TV",
   "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
   "published": "2026-12-17T14:59Z",
-  "age_hours": 41,
+  "age_hours": 66,
   "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-  "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-  "published": "2026-12-17T14:30Z",
-  "age_hours": 42,
-  "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
  },
  {
   "source": "The Conversation — Education",
@@ -436,7 +446,7 @@
   "title": "The next great teachers may already be in the classroom – how Colorado is cultivating future instructors",
   "url": "https://theconversation.com/the-next-great-teachers-may-already-be-in-the-classroom-how-colorado-is-cultivating-future-instructors-282220",
   "published": "2026-12-17T13:44Z",
-  "age_hours": 43,
+  "age_hours": 67,
   "summary": "Pathways that make becoming a teacher more accessible may be part of the solution to Colorado’s teacher shortage."
  },
  {
@@ -446,7 +456,7 @@
   "title": "Virtual Reality Program Trains K–12 Teachers on Immersive Technology",
   "url": "https://edtechmagazine.com/k12/article/2026/12/virtual-reality-program-trains-k-12-teachers-immersive-technology",
   "published": "2026-12-17T13:08Z",
-  "age_hours": 38,
+  "age_hours": 63,
   "summary": "Funded by a grant from Meta’s Los Lunas Data Center, New Mexico State University Global Campus launched \"VR Readiness for K–12 Educators\" in August 2026. The self-paced online courses teach K–12 teachers how to use immersive technologies in the classroom, with lessons on instructional design, implementation and real-world applications that support student engagement and learning. “We want educator"
  },
  {
@@ -456,167 +466,7 @@
   "title": "Student use of AI for homework rises–as do concerns about critical thinking skills",
   "url": "https://www.eschoolnews.com/digital-learning/2026/12/17/student-use-ai-learning-skills/",
   "published": "2026-12-17T10:00Z",
-  "age_hours": 46,
+  "age_hours": 71,
   "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/03/students-AI-learning.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"Students are clearly embracing AI as a learning tool, but they’re also conflicted about what it means for their own learning.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" srcset=\"https://www.eschoolnews.co"
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "How Higgsfield built a fast-growing business around AI video",
-  "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-  "published": "2026-12-17T04:53Z",
-  "age_hours": 51,
-  "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
- },
- {
-  "source": "Anthropic News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Introducing Claude Conjectures",
-  "url": "https://www.anthropic.com/conjectures",
-  "published": "2026-12-17T00:00Z",
-  "age_hours": 56,
-  "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them."
- },
- {
-  "source": "EdSurge",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
-  "url": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
-  "published": "2026-12-17T00:00Z",
-  "age_hours": 56,
-  "summary": "Assignments that stretch student thinking must change at the pace of technology."
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-  "published": "2026-12-17T00:00Z",
-  "age_hours": 56,
-  "summary": ""
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "SmolSwarm: learning to collaborate through self-distillation",
-  "url": "https://huggingface.co/blog/smolswarm",
-  "published": "2026-12-17T00:00Z",
-  "age_hours": 56,
-  "summary": ""
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "PerfectTed is making AI everyone’s advantage",
-  "url": "https://openai.com/business/customer-stories/perfectted",
-  "published": "2026-12-17T00:00Z",
-  "age_hours": 56,
-  "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>"
- },
- {
-  "source": "The Conversation — Canada Education",
-  "cat": "skola",
-  "lang": "en",
-  "title": "When it comes to hiring Indigenous faculty at Canadian universities, one word doesn’t fit all",
-  "url": "https://theconversation.com/when-it-comes-to-hiring-indigenous-faculty-at-canadian-universities-one-word-doesnt-fit-all-298095",
-  "published": "2026-12-16T19:31Z",
-  "age_hours": 61,
-  "summary": "Universities created Indigenous identity policies in the name of reconciliation. But if they don’t prioritize scholars from Canada, they fall short of that goal."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Skolchefer: Så arbetar vi med reformerna just nu",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/skolchefer-sa-arbetar-vi-med-reformerna-just-nu/",
-  "published": "2026-12-16T15:18Z",
-  "age_hours": 66,
-  "summary": "Här svarar tre skolchefer på hur deras organisation arbetar med de många reformerna på skolområdet just nu."
- },
- {
-  "source": "Apple Newsroom",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Micron and Apple expand partnership with American-made memory",
-  "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-  "published": "2026-12-16T14:15Z",
-  "age_hours": 66,
-  "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership."
- },
- {
-  "source": "Apple Newsroom",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Apple Home Collection available starting today",
-  "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-  "published": "2026-12-16T13:59Z",
-  "age_hours": 66,
-  "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase."
- },
- {
-  "source": "The Conversation — Education",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Jingle all the way to school? When it comes to Christmas and other holidays, schools walk a fine line",
-  "url": "https://theconversation.com/jingle-all-the-way-to-school-when-it-comes-to-christmas-and-other-holidays-schools-walk-a-fine-line-299172",
-  "published": "2026-12-16T13:42Z",
-  "age_hours": 67,
-  "summary": "Public schools cannot promote or discourage religious beliefs or lead religious observances. But it gets murkier when it comes to activities outside of the formal curriculum."
- },
- {
-  "source": "Class Tech Tips",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "3 Websites to Make a Virtual Museum With Students",
-  "url": "https://classtechtips.com/2026/12/16/virtual-museum-with-students/",
-  "published": "2026-12-16T13:05Z",
-  "age_hours": 67,
-  "summary": "<p>Explore websites to make a virtual museum with students, plus template ideas, and grade level and rubric tips for your next unit showcase.</p> <p>The post <a href=\"https://classtechtips.com/2026/12/16/virtual-museum-with-students/\">3 Websites to Make a Virtual Museum With Students</a> appeared first on <a href=\"https://classtechtips.com\">Class Tech Tips</a>.</p>"
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Hugging Face Memo Series",
-  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-  "published": "2026-12-16T12:20Z",
-  "age_hours": 68,
-  "summary": ""
- },
- {
-  "source": "EdTech Magazine K-12",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "School Safety Planning: Moving From Compliance to Culture",
-  "url": "https://edtechmagazine.com/k12/article/2026/12/school-safety-planning-moving-compliance-culture",
-  "published": "2026-12-16T11:48Z",
-  "age_hours": 64,
-  "summary": "Key Takeaways Train students and staff never to prop doors open. Start with an honest security assessment and compare notes with peers. Form a safety committee with parents, law enforcement, students and teachers. Build a threat assessment process for concerning student behavior."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Krönika: Aldrig har den etiska kompassen varit viktigare",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/kronika-aldrig-har-den-etiska-kompassen-varit-viktigare/",
-  "published": "2026-12-16T11:33Z",
-  "age_hours": 70,
-  "summary": "Jag vill stå för en skola som präglas av värme, trygga tillitsfulla relationer och fokus på kunskap – inte hårdare krav, mer regler, utanförskap och en tydlig uppdelning i ett vi och dem, skriver rektor Linda Forssén."
- },
- {
-  "source": "eSchool News",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "What schools need to know about accessibility compliance",
-  "url": "https://www.eschoolnews.com/educational-leadership/2026/12/16/what-schools-need-to-know-about-accessibility-compliance/",
-  "published": "2026-12-16T10:00Z",
-  "age_hours": 70,
-  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/04/accessibility-compliance.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"Accessibility compliance ensures students, parents, and community members with disabilities can properly and effectively access content.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" loading=\"lazy\" srcs"
  }
 ]
