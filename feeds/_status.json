@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:38:32Z",
+  "updated": "2026-12-21T09:27:40Z",
   "ok": 19,
   "failed": 2,
   "feeds": [
@@ -73,7 +73,7 @@
       "lang": "en",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "bytes": 17145
+      "bytes": 17056
     },
     {
       "id": "huggingface",
@@ -127,7 +127,7 @@
       "lang": "en",
       "url": "https://thejournal.com/rss-feeds/all-articles.aspx",
       "ok": true,
-      "bytes": 21486
+      "bytes": 20173
     },
     {
       "id": "eschoolnews",
@@ -163,7 +163,7 @@
       "lang": "en",
       "url": "https://www.oph.fi/en/latest.rss",
       "ok": true,
-      "bytes": 18669
+      "bytes": 18616
     },
     {
       "id": "conversation_canada",
@@ -203,7 +203,7 @@
         "undervisning"
       ],
       "ok": true,
-      "bytes": 101744
+      "bytes": 99537
     }
   ]
 }
