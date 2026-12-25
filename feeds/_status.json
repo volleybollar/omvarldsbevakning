@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:11:00Z",
+  "updated": "2026-12-25T09:21:49Z",
   "ok": 19,
   "failed": 2,
   "feeds": [
@@ -73,7 +73,7 @@
       "lang": "en",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "bytes": 16695
+      "bytes": 16172
     },
     {
       "id": "huggingface",
@@ -136,7 +136,7 @@
       "lang": "en",
       "url": "https://www.eschoolnews.com/feed/",
       "ok": true,
-      "bytes": 1964976
+      "bytes": 1969406
     },
     {
       "id": "conversation_edu",
