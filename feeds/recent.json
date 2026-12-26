@@ -3,10 +3,20 @@
   "source": "TechCrunch AI",
   "cat": "ai",
   "lang": "en",
+  "title": "2026 was the year AI pace-quitting became a thing",
+  "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "published": "2026-12-25T23:25Z",
+  "age_hours": 10,
+  "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
   "published": "2026-12-24T22:32Z",
-  "age_hours": 11,
+  "age_hours": 34,
   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
  },
  {
@@ -16,7 +26,7 @@
   "title": "Why tech made us feel insane this year",
   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
   "published": "2026-12-24T16:01Z",
-  "age_hours": 17,
+  "age_hours": 41,
   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
  },
  {
@@ -26,7 +36,7 @@
   "title": "Popular to-do app Things now works with ChatGPT and Claude",
   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
   "published": "2026-12-24T15:00Z",
-  "age_hours": 18,
+  "age_hours": 42,
   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
  },
  {
@@ -36,7 +46,7 @@
   "title": "The trends shaping K-12 education this year",
   "url": "https://www.eschoolnews.com/innovative-teaching/2026/12/24/the-trends-shaping-k-12-education-this-year/",
   "published": "2026-12-24T10:00Z",
-  "age_hours": 23,
+  "age_hours": 47,
   "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/09/education-trends.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"From AI and student engagement to teacher support, education trends are focused on turning innovation into meaningful impact.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://w"
  },
  {
@@ -46,7 +56,7 @@
   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
   "published": "2026-12-23T22:19Z",
-  "age_hours": 35,
+  "age_hours": 59,
   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
  },
  {
@@ -56,7 +66,7 @@
   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
   "published": "2026-12-23T18:51Z",
-  "age_hours": 39,
+  "age_hours": 62,
   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
  },
  {
@@ -66,7 +76,7 @@
   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
   "published": "2026-12-23T18:12Z",
-  "age_hours": 39,
+  "age_hours": 63,
   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
  },
  {
@@ -76,7 +86,7 @@
   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
   "published": "2026-12-23T16:43Z",
-  "age_hours": 41,
+  "age_hours": 64,
   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
  },
  {
@@ -86,7 +96,7 @@
   "title": "Biträdande rektorn: ”Vill man förändra ett skolsystem ska man vara verksam i det”",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/bitradande-rektorn-vill-man-forandra-ett-skolsystem-ska-man-vara-verksam-i-det/",
   "published": "2026-12-23T14:41Z",
-  "age_hours": 44,
+  "age_hours": 67,
   "summary": "”Vill man förändra ett skolsystem som slår ut så många elever, så ska man vara verksam i det”. Så säger Maria Sellberg, biträdande rektor på Norra Real i Stockholm. Som skolledare på skolan arbetar hon för en gemenskap som ger plats åt alla."
  },
  {
@@ -96,7 +106,7 @@
   "title": "Tips: Här är böckerna för dig som skolledare",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/tips-har-ar-bockerna-for-dig-som-skolledare/",
   "published": "2026-12-23T14:12Z",
-  "age_hours": 44,
+  "age_hours": 68,
   "summary": "Letar du ny läsning om ledarskap och skola inför terminen 2027? Här är ett axplock av böcker som Skolledaren skrivit om under 2026."
  },
  {
@@ -106,7 +116,7 @@
   "title": "Guide: Kom igång med medledarskapet på din skola",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/guide-kom-igang-med-medledarskapet-pa-din-skola/",
   "published": "2026-12-23T13:06Z",
-  "age_hours": 45,
+  "age_hours": 69,
   "summary": "5 råd från psykologerna Annika Gistvall och Johanna Rådeström, experter inom organisationspsykologi, om medledarskap."
  },
  {
@@ -116,7 +126,7 @@
   "title": "Rektor Monica: Tre exempel på hur jag arbetar med medledarskap",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/rektor-monica-tre-exempel-pa-hur-jag-arbetar-med-medledarskap/",
   "published": "2026-12-23T13:06Z",
-  "age_hours": 45,
+  "age_hours": 69,
   "summary": "Monica Gunnars Jareholm, rektor på Utmelandsskolan skola F–6 i Mora, om hur de arbetar på skolan med medledarskap."
  },
  {
@@ -126,7 +136,7 @@
   "title": "EdTech Reflection Checklist: Lessons from 400 Podcast Episodes",
   "url": "https://classtechtips.com/2026/12/23/edtech-reflection-checklist/",
   "published": "2026-12-23T13:05Z",
-  "age_hours": 44,
+  "age_hours": 68,
   "summary": "<p>Download a free EdTech reflection checklist to look back on your tech use, find one area to grow, and plan with purpose for the new year.</p> <p>The post <a href=\"https://classtechtips.com/2026/12/23/edtech-reflection-checklist/\">EdTech Reflection Checklist: Lessons from 400 Podcast Episodes</a> appeared first on <a href=\"https://classtechtips.com\">Class Tech Tips</a>.</p>"
  },
  {
@@ -136,7 +146,7 @@
   "title": "Så får du medledarskapet att fungera",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/sa-far-du-medledarskapet-att-fungera/",
   "published": "2026-12-23T13:05Z",
-  "age_hours": 45,
+  "age_hours": 69,
   "summary": "Inom skolan finns ofta flera lager av ledare som utövar ledarskap, som rektor, biträdande rektor, förstelärare, special­lärare och specialpedagoger, arbetslagsledare och lärare. Hur får man som rektor till ett fungerande med­ledarskap i en komplex verksamhet?"
  },
  {
@@ -146,7 +156,7 @@
   "title": "A Practical Guide to Retaining K–12 IT Talent",
   "url": "https://edtechmagazine.com/k12/article/2026/12/practical-guide-retaining-k-12-it-talent",
   "published": "2026-12-23T12:24Z",
-  "age_hours": 40,
+  "age_hours": 64,
   "summary": "In the past decade, the work of a K–12 IT professional has increased exponentially. Technology is now critical to virtually every district department. Experienced staffers are extremely valuable in school districts, where long-tenured team members carry institutional knowledge that can lend itself to better strategic planning. But retaining talented IT professionals is getting harder for K–12 dist"
  },
  {
@@ -156,7 +166,7 @@
   "title": "Skolledarna: Följ upp konsekvenserna av tjänstefelsdomen",
   "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/skolledarna-folj-upp-konsekvenserna-av-tjanstefelsdomen/",
   "published": "2026-12-23T10:57Z",
-  "age_hours": 47,
+  "age_hours": 71,
   "summary": "Skolverkets rapport visar att rektorernas skyldighet att polisanmäla misstänkta brott har förändrat hur rektorer agerar. Men undersökningen är gjord innan den uppmärksammade tjänstefelsdomen i Västerbotten – och Sveriges Skolledare efterlyser en ny uppföljning. – Rektorer ska göra svåra bedömningar utan att gränserna är tillräckligt tydliga, säger Ann-Charlotte Gavelin Rydman, förbundsordförande."
  },
  {
@@ -166,187 +176,7 @@
   "title": "Designing assessments that assume AI is present",
   "url": "https://www.eschoolnews.com/digital-learning/2026/12/23/designing-assessments-that-assume-ai-is-present/",
   "published": "2026-12-23T10:00Z",
-  "age_hours": 47,
+  "age_hours": 71,
   "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/03/AI-classroom.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"The goal is not to eliminate AI from the classroom; the goal is to ensure that human thinking remains central.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" srcset=\"https://www.eschoolnews.com/files/2026/03/AI-clas"
- },
- {
-  "source": "EdSurge",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
-  "url": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
-  "published": "2026-12-23T00:00Z",
-  "age_hours": 57,
-  "summary": "Listening to the year’s best episodes, educators discussed checking AI graders, honoring home languages, supporting new teachers, and more."
- },
- {
-  "source": "EdSurge",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
-  "url": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
-  "published": "2026-12-23T00:00Z",
-  "age_hours": 57,
-  "summary": ""
- },
- {
-  "source": "EdSurge",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "‘It Has Reminded Us of What Matters Most’: Education’s Bright Spots in 2026",
-  "url": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026",
-  "published": "2026-12-23T00:00Z",
-  "age_hours": 57,
-  "summary": "In a year dominated by AI, teachers, researchers and executives say they valued people most — and the hard questions technology forced them to ask."
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Animating worlds",
-  "url": "https://openai.com/index/animating-worlds",
-  "published": "2026-12-23T00:00Z",
-  "age_hours": 57,
-  "summary": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>"
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "A Sonnet for Another Machine",
-  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-  "published": "2026-12-23T00:00Z",
-  "age_hours": 57,
-  "summary": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>"
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-  "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-  "published": "2026-12-22T21:13Z",
-  "age_hours": 60,
-  "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "AI agents are asking questions about their consciousness",
-  "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-  "published": "2026-12-22T20:43Z",
-  "age_hours": 61,
-  "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-  "url": "https://openai.com/index/chatgpt-financial-services-updates",
-  "published": "2026-12-22T19:00Z",
-  "age_hours": 62,
-  "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>"
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-  "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-  "published": "2026-12-22T16:41Z",
-  "age_hours": 65,
-  "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-  "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-  "published": "2026-12-22T15:45Z",
-  "age_hours": 66,
-  "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Are we in the middle of the next crypto war?",
-  "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-  "published": "2026-12-22T15:00Z",
-  "age_hours": 66,
-  "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
- },
- {
-  "source": "EdTech Magazine K-12",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "FCC E-Rate Program Review: What Happened, and What Schools Should Do Next",
-  "url": "https://edtechmagazine.com/k12/article/2026/12/fcc-e-rate-program-review-what-happened-and-what-schools-should-do-next",
-  "published": "2026-12-22T14:08Z",
-  "age_hours": 62,
-  "summary": "Key Takeaways Start Funding Year 2027 E-Rate work now to get ahead of the busiest time. Post Form 470 and wait the required 28 days. Evaluate bids, sign a contract and file Form 471. Subscribe to the USAC News Brief for date updates."
- },
- {
-  "source": "Google DeepMind Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Bringing real-time security oversight to AI agents",
-  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-  "published": "2026-12-22T14:02Z",
-  "age_hours": 67,
-  "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Rektorn: ”Skulle behöva anställa någon för att sköta alla anmälningar”",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/rektorn-skulle-behova-anstalla-nagon-for-att-skota-alla-anmalningar/",
-  "published": "2026-12-22T13:40Z",
-  "age_hours": 69,
-  "summary": "Frågan om rektorers lagstadgade skyldighet att polisanmäla brott som elever misstänks ha begått har väckt mycket uppmärksamhet. Håkan Byström, rektor på Nipanskolan i Sollefteå, har själv blivit polisanmäld för att inte ha anmält en incident. – Ska lagen tolkas bokstavligt så skulle jag behöva anställa en person för att sköta alla polisanmälningar. Det behövs förtydliganden, säger han."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-  "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-  "published": "2026-12-22T13:33Z",
-  "age_hours": 68,
-  "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
- },
- {
-  "source": "OpenAI News",
-  "cat": "ai",
-  "lang": "en",
-  "title": "An update on OpenAI’s approach to safety cases",
-  "url": "https://openai.com/index/openai-safety-cases-update",
-  "published": "2026-12-22T12:00Z",
-  "age_hours": 69,
-  "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>"
- },
- {
-  "source": "Class Tech Tips",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Running Literature Circles With a Digital Twist – Easy EdTech Podcast 402",
-  "url": "https://classtechtips.com/2026/12/22/running-literature-circles-402/",
-  "published": "2026-12-22T10:00Z",
-  "age_hours": 71,
-  "summary": "<p>Get tips for running literature circles with digital tools and AI to spark student discussions and customize activities for your classroom.</p> <p>The post <a href=\"https://classtechtips.com/2026/12/22/running-literature-circles-402/\">Running Literature Circles With a Digital Twist &#8211; Easy EdTech Podcast 402</a> appeared first on <a href=\"https://classtechtips.com\">Class Tech Tips</a>.</p>"
- },
- {
-  "source": "eSchool News",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Here’s a new need-to-know for the AI classroom",
-  "url": "https://www.eschoolnews.com/digital-learning/2026/12/22/heres-a-new-need-to-know-for-the-ai-classroom/",
-  "published": "2026-12-22T10:00Z",
-  "age_hours": 71,
-  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/04/AI-classroom-PBL.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"In an AI-rich classroom where ideas are abundant and answers are cheap, the scarce resource is not information--it is ownership.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" loading=\"lazy\" srcset=\"https://www."
  }
 ]
