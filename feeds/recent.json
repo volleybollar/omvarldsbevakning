@@ -3,10 +3,30 @@
   "source": "TechCrunch AI",
   "cat": "ai",
   "lang": "en",
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "published": "2026-12-26T21:30Z",
+  "age_hours": 12,
+  "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "published": "2026-12-26T18:25Z",
+  "age_hours": 15,
+  "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
   "title": "2026 was the year AI pace-quitting became a thing",
   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
   "published": "2026-12-25T23:25Z",
-  "age_hours": 10,
+  "age_hours": 34,
   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
  },
  {
@@ -16,7 +36,7 @@
   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
   "published": "2026-12-24T22:32Z",
-  "age_hours": 34,
+  "age_hours": 59,
   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
  },
  {
@@ -26,7 +46,7 @@
   "title": "Why tech made us feel insane this year",
   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
   "published": "2026-12-24T16:01Z",
-  "age_hours": 41,
+  "age_hours": 65,
   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
  },
  {
@@ -36,7 +56,7 @@
   "title": "Popular to-do app Things now works with ChatGPT and Claude",
   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
   "published": "2026-12-24T15:00Z",
-  "age_hours": 42,
+  "age_hours": 66,
   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
  },
  {
@@ -46,137 +66,7 @@
   "title": "The trends shaping K-12 education this year",
   "url": "https://www.eschoolnews.com/innovative-teaching/2026/12/24/the-trends-shaping-k-12-education-this-year/",
   "published": "2026-12-24T10:00Z",
-  "age_hours": 47,
+  "age_hours": 71,
   "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/09/education-trends.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"From AI and student engagement to teacher support, education trends are focused on turning innovation into meaningful impact.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://w"
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-  "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-  "published": "2026-12-23T22:19Z",
-  "age_hours": 59,
-  "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-  "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-  "published": "2026-12-23T18:51Z",
-  "age_hours": 62,
-  "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-  "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-  "published": "2026-12-23T18:12Z",
-  "age_hours": 63,
-  "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-  "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-  "published": "2026-12-23T16:43Z",
-  "age_hours": 64,
-  "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Biträdande rektorn: ”Vill man förändra ett skolsystem ska man vara verksam i det”",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/bitradande-rektorn-vill-man-forandra-ett-skolsystem-ska-man-vara-verksam-i-det/",
-  "published": "2026-12-23T14:41Z",
-  "age_hours": 67,
-  "summary": "”Vill man förändra ett skolsystem som slår ut så många elever, så ska man vara verksam i det”. Så säger Maria Sellberg, biträdande rektor på Norra Real i Stockholm. Som skolledare på skolan arbetar hon för en gemenskap som ger plats åt alla."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Tips: Här är böckerna för dig som skolledare",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/tips-har-ar-bockerna-for-dig-som-skolledare/",
-  "published": "2026-12-23T14:12Z",
-  "age_hours": 68,
-  "summary": "Letar du ny läsning om ledarskap och skola inför terminen 2027? Här är ett axplock av böcker som Skolledaren skrivit om under 2026."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Guide: Kom igång med medledarskapet på din skola",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/guide-kom-igang-med-medledarskapet-pa-din-skola/",
-  "published": "2026-12-23T13:06Z",
-  "age_hours": 69,
-  "summary": "5 råd från psykologerna Annika Gistvall och Johanna Rådeström, experter inom organisationspsykologi, om medledarskap."
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Rektor Monica: Tre exempel på hur jag arbetar med medledarskap",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/rektor-monica-tre-exempel-pa-hur-jag-arbetar-med-medledarskap/",
-  "published": "2026-12-23T13:06Z",
-  "age_hours": 69,
-  "summary": "Monica Gunnars Jareholm, rektor på Utmelandsskolan skola F–6 i Mora, om hur de arbetar på skolan med medledarskap."
- },
- {
-  "source": "Class Tech Tips",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "EdTech Reflection Checklist: Lessons from 400 Podcast Episodes",
-  "url": "https://classtechtips.com/2026/12/23/edtech-reflection-checklist/",
-  "published": "2026-12-23T13:05Z",
-  "age_hours": 68,
-  "summary": "<p>Download a free EdTech reflection checklist to look back on your tech use, find one area to grow, and plan with purpose for the new year.</p> <p>The post <a href=\"https://classtechtips.com/2026/12/23/edtech-reflection-checklist/\">EdTech Reflection Checklist: Lessons from 400 Podcast Episodes</a> appeared first on <a href=\"https://classtechtips.com\">Class Tech Tips</a>.</p>"
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Så får du medledarskapet att fungera",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/sa-far-du-medledarskapet-att-fungera/",
-  "published": "2026-12-23T13:05Z",
-  "age_hours": 69,
-  "summary": "Inom skolan finns ofta flera lager av ledare som utövar ledarskap, som rektor, biträdande rektor, förstelärare, special­lärare och specialpedagoger, arbetslagsledare och lärare. Hur får man som rektor till ett fungerande med­ledarskap i en komplex verksamhet?"
- },
- {
-  "source": "EdTech Magazine K-12",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "A Practical Guide to Retaining K–12 IT Talent",
-  "url": "https://edtechmagazine.com/k12/article/2026/12/practical-guide-retaining-k-12-it-talent",
-  "published": "2026-12-23T12:24Z",
-  "age_hours": 64,
-  "summary": "In the past decade, the work of a K–12 IT professional has increased exponentially. Technology is now critical to virtually every district department. Experienced staffers are extremely valuable in school districts, where long-tenured team members carry institutional knowledge that can lend itself to better strategic planning. But retaining talented IT professionals is getting harder for K–12 dist"
- },
- {
-  "source": "Skolledaren",
-  "cat": "skola",
-  "lang": "sv",
-  "title": "Skolledarna: Följ upp konsekvenserna av tjänstefelsdomen",
-  "url": "https://www.skolledaren.se/aktuellt/nyheter/2026/12/skolledarna-folj-upp-konsekvenserna-av-tjanstefelsdomen/",
-  "published": "2026-12-23T10:57Z",
-  "age_hours": 71,
-  "summary": "Skolverkets rapport visar att rektorernas skyldighet att polisanmäla misstänkta brott har förändrat hur rektorer agerar. Men undersökningen är gjord innan den uppmärksammade tjänstefelsdomen i Västerbotten – och Sveriges Skolledare efterlyser en ny uppföljning. – Rektorer ska göra svåra bedömningar utan att gränserna är tillräckligt tydliga, säger Ann-Charlotte Gavelin Rydman, förbundsordförande."
- },
- {
-  "source": "eSchool News",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "Designing assessments that assume AI is present",
-  "url": "https://www.eschoolnews.com/digital-learning/2026/12/23/designing-assessments-that-assume-ai-is-present/",
-  "published": "2026-12-23T10:00Z",
-  "age_hours": 71,
-  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/03/AI-classroom.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"The goal is not to eliminate AI from the classroom; the goal is to ensure that human thinking remains central.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" srcset=\"https://www.eschoolnews.com/files/2026/03/AI-clas"
  }
 ]
