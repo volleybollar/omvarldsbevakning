@@ -1,12 +1,52 @@
 [
  {
+  "source": "eSchool News",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "Using generative tools to deepen, not replace, human connection in schools",
+  "url": "https://www.eschoolnews.com/digital-learning/2026/12/28/using-generative-tools-to-deepen-not-replace-human-connection-in-schools/",
+  "published": "2026-12-28T10:00Z",
+  "age_hours": 0,
+  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/01/AI-empathy-schools.jpeg\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"AI can’t perform human actions like empathy for us, but it can help students and educators practice and prepare for them.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://ww"
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "published": "2026-12-27T22:15Z",
+  "age_hours": 12,
+  "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "published": "2026-12-27T19:32Z",
+  "age_hours": 15,
+  "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+  "published": "2026-12-27T17:00Z",
+  "age_hours": 17,
+  "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+ },
+ {
   "source": "TechCrunch AI",
   "cat": "ai",
   "lang": "en",
   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
   "published": "2026-12-26T21:30Z",
-  "age_hours": 12,
+  "age_hours": 37,
   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
  },
  {
@@ -16,7 +56,7 @@
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
   "published": "2026-12-26T18:25Z",
-  "age_hours": 15,
+  "age_hours": 40,
   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
  },
  {
@@ -26,47 +66,7 @@
   "title": "2026 was the year AI pace-quitting became a thing",
   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
   "published": "2026-12-25T23:25Z",
-  "age_hours": 34,
-  "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-  "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-  "published": "2026-12-24T22:32Z",
   "age_hours": 59,
-  "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Why tech made us feel insane this year",
-  "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-  "published": "2026-12-24T16:01Z",
-  "age_hours": 65,
-  "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Popular to-do app Things now works with ChatGPT and Claude",
-  "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-  "published": "2026-12-24T15:00Z",
-  "age_hours": 66,
-  "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
- },
- {
-  "source": "eSchool News",
-  "cat": "digitalisering",
-  "lang": "en",
-  "title": "The trends shaping K-12 education this year",
-  "url": "https://www.eschoolnews.com/innovative-teaching/2026/12/24/the-trends-shaping-k-12-education-this-year/",
-  "published": "2026-12-24T10:00Z",
-  "age_hours": 71,
-  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/09/education-trends.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"From AI and student engagement to teacher support, education trends are focused on turning innovation into meaningful impact.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://w"
+  "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
  }
 ]
