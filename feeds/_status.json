@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:11:25Z",
+  "updated": "2026-12-29T09:53:45Z",
   "ok": 18,
   "failed": 3,
   "feeds": [
@@ -73,7 +73,7 @@
       "lang": "en",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "bytes": 17293
+      "bytes": 16730
     },
     {
       "id": "huggingface",
@@ -154,7 +154,7 @@
       "lang": "en",
       "url": "https://edtechmagazine.com/k12/rss.xml",
       "ok": true,
-      "bytes": 10981
+      "bytes": 10999
     },
     {
       "id": "edufi",
@@ -203,7 +203,7 @@
         "undervisning"
       ],
       "ok": true,
-      "bytes": 106183
+      "bytes": 105571
     }
   ]
 }
