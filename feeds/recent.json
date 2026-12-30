@@ -3,10 +3,80 @@
   "source": "TechCrunch AI",
   "cat": "ai",
   "lang": "en",
+  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "published": "2026-12-30T00:02Z",
+  "age_hours": 10,
+  "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "published": "2026-12-29T23:23Z",
+  "age_hours": 10,
+  "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+  "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+  "published": "2026-12-29T20:15Z",
+  "age_hours": 13,
+  "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+  "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+  "published": "2026-12-29T16:05Z",
+  "age_hours": 18,
+  "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
+  "title": "AI will get cheaper to use, and pricier to build, in 2027",
+  "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+  "published": "2026-12-29T15:45Z",
+  "age_hours": 18,
+  "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+ },
+ {
+  "source": "Class Tech Tips",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "Tips and Tools for Making Comics Across the Curriculum – Easy EdTech Podcast 403",
+  "url": "https://classtechtips.com/2026/12/29/tools-for-making-comics-403/",
+  "published": "2026-12-29T10:00Z",
+  "age_hours": 24,
+  "summary": "<p>Check out seven digital tools for making comics with students, plus easy project ideas and tips for using comics across the curriculum.</p> <p>The post <a href=\"https://classtechtips.com/2026/12/29/tools-for-making-comics-403/\">Tips and Tools for Making Comics Across the Curriculum &#8211; Easy EdTech Podcast 403</a> appeared first on <a href=\"https://classtechtips.com\">Class Tech Tips</a>.</p>"
+ },
+ {
+  "source": "eSchool News",
+  "cat": "digitalisering",
+  "lang": "en",
+  "title": "Oracy is a critical link for multilingual learners",
+  "url": "https://www.eschoolnews.com/innovative-teaching/2026/12/29/oracy-is-a-critical-link-for-multilingual-learners/",
+  "published": "2026-12-29T10:00Z",
+  "age_hours": 24,
+  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/05/oracy-multilingual-students.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"When oracy is embedded, students move from answering to reasoning, from participation to contribution, and from silence to voice.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" sr"
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
   "published": "2026-12-28T22:30Z",
-  "age_hours": 11,
+  "age_hours": 35,
   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
  },
  {
@@ -16,7 +86,7 @@
   "title": "Can a word-guessing game keep AI under control?",
   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
   "published": "2026-12-28T21:27Z",
-  "age_hours": 12,
+  "age_hours": 36,
   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
  },
  {
@@ -26,7 +96,7 @@
   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
   "published": "2026-12-28T20:33Z",
-  "age_hours": 13,
+  "age_hours": 37,
   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
  },
  {
@@ -36,7 +106,7 @@
   "title": "Is AI Saving Teachers Time? Here’s How K–12 Districts Can Tell",
   "url": "https://edtechmagazine.com/k12/article/2026/12/ai-saving-teachers-time-heres-how-k-12-districts-can-tell",
   "published": "2026-12-28T13:14Z",
-  "age_hours": 16,
+  "age_hours": 39,
   "summary": "Many K–12 schools are encouraging their teachers to use artificial intelligence for grading, lesson planning and instruction. They often tout the timesaving value of these tools, which can cut out some of the more repetitive tasks such as filling in forms and reviewing instructional materials. “I haven’t talked to one district that says AI hasn’t saved time,” says Michael Berardino, senior researc"
  },
  {
@@ -46,8 +116,8 @@
   "title": "Using generative tools to deepen, not replace, human connection in schools",
   "url": "https://www.eschoolnews.com/digital-learning/2026/12/28/using-generative-tools-to-deepen-not-replace-human-connection-in-schools/",
   "published": "2026-12-28T10:00Z",
-  "age_hours": 24,
-  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/01/AI-empathy-schools.jpeg\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"AI can’t perform human actions like empathy for us, but it can help students and educators practice and prepare for them.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://ww"
+  "age_hours": 48,
+  "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/01/AI-empathy-schools.jpeg\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"AI can’t perform human actions like empathy for us, but it can help students and educators practice and prepare for them.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" srcset=\"https://www.eschoolnews.com/fil"
  },
  {
   "source": "TechCrunch AI",
@@ -56,7 +126,7 @@
   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
   "published": "2026-12-27T22:15Z",
-  "age_hours": 36,
+  "age_hours": 59,
   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
  },
  {
@@ -66,7 +136,7 @@
   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
   "published": "2026-12-27T19:32Z",
-  "age_hours": 38,
+  "age_hours": 62,
   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
  },
  {
@@ -76,27 +146,7 @@
   "title": "Asia-Pacific ends 2026 on high cyber alert",
   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
   "published": "2026-12-27T17:00Z",
-  "age_hours": 41,
+  "age_hours": 65,
   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-  "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-  "published": "2026-12-26T21:30Z",
-  "age_hours": 60,
-  "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-  "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-  "published": "2026-12-26T18:25Z",
-  "age_hours": 63,
-  "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
  }
 ]
