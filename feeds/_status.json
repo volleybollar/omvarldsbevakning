@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:45:24Z",
+  "updated": "2027-01-01T10:03:52Z",
   "ok": 19,
   "failed": 2,
   "feeds": [
@@ -73,7 +73,7 @@
       "lang": "en",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "bytes": 17267
+      "bytes": 17234
     },
     {
       "id": "huggingface",
@@ -82,7 +82,7 @@
       "lang": "en",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "bytes": 31414
+      "bytes": 31448
     },
     {
       "id": "midjourney",
@@ -136,7 +136,7 @@
       "lang": "en",
       "url": "https://www.eschoolnews.com/feed/",
       "ok": true,
-      "bytes": 1971019
+      "bytes": 1968606
     },
     {
       "id": "conversation_edu",
