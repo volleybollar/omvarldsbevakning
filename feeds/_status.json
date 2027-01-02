@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:03:52Z",
+  "updated": "2027-01-02T09:29:25Z",
   "ok": 19,
   "failed": 2,
   "feeds": [
@@ -46,7 +46,7 @@
       "lang": "en",
       "url": "https://blogs.microsoft.com/feed/",
       "ok": true,
-      "bytes": 156751
+      "bytes": 156767
     },
     {
       "id": "apple",
@@ -73,7 +73,7 @@
       "lang": "en",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "ok": true,
-      "bytes": 17234
+      "bytes": 17601
     },
     {
       "id": "huggingface",
@@ -127,7 +127,7 @@
       "lang": "en",
       "url": "https://thejournal.com/rss-feeds/all-articles.aspx",
       "ok": true,
-      "bytes": 15898
+      "bytes": 13743
     },
     {
       "id": "eschoolnews",

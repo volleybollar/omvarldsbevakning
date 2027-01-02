@@ -3,10 +3,20 @@
   "source": "TechCrunch AI",
   "cat": "ai",
   "lang": "en",
+  "title": "How to regain control of your feed if you’re sticking with social media",
+  "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+  "published": "2027-01-01T18:00Z",
+  "age_hours": 15,
+  "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+ },
+ {
+  "source": "TechCrunch AI",
+  "cat": "ai",
+  "lang": "en",
   "title": "AI is coming up with math that even experts find strange",
   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
   "published": "2026-12-31T19:27Z",
-  "age_hours": 15,
+  "age_hours": 38,
   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
  },
  {
@@ -16,7 +26,7 @@
   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
   "published": "2026-12-31T18:30Z",
-  "age_hours": 16,
+  "age_hours": 39,
   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
  },
  {
@@ -26,8 +36,18 @@
   "title": "Edtech stakeholders urge support for E-Rate program",
   "url": "https://www.eschoolnews.com/it-leadership/2026/12/31/edtech-stakeholders-urge-support-for-e-rate-program/",
   "published": "2026-12-31T10:00Z",
-  "age_hours": 24,
+  "age_hours": 47,
   "summary": "<img width=\"500\" height=\"333\" src=\"https://www.eschoolnews.com/files/2026/11/E-Rate-CoSN.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"Groups urge Congress to preserve the E-Rate, which provides essential broadband support for schools and libraries as connectivity needs grow.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" fetchpriority=\"high\" srcset"
+ },
+ {
+  "source": "Hugging Face Blog",
+  "cat": "ai",
+  "lang": "en",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "published": "2026-12-31T00:00Z",
+  "age_hours": 57,
+  "summary": ""
  },
  {
   "source": "TechCrunch AI",
@@ -36,7 +56,7 @@
   "title": "How to get the AI pop-ups in your Google Docs to go away",
   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
   "published": "2026-12-30T15:27Z",
-  "age_hours": 43,
+  "age_hours": 66,
   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
  },
  {
@@ -46,7 +66,7 @@
   "title": "40 New Year Reflection Questions for Students",
   "url": "https://classtechtips.com/2026/12/30/new-year-reflection-questions-for-students/",
   "published": "2026-12-30T13:12Z",
-  "age_hours": 45,
+  "age_hours": 68,
   "summary": "<p>Try these 40 New Year reflection questions for students to reset after winter break, with EdTech tips and ways for students to share goals.</p> <p>The post <a href=\"https://classtechtips.com/2026/12/30/new-year-reflection-questions-for-students/\">40 New Year Reflection Questions for Students</a> appeared first on <a href=\"https://classtechtips.com\">Class Tech Tips</a>.</p>"
  },
  {
@@ -56,7 +76,7 @@
   "title": "5 Ways K–12 Districts Can Avoid Making Mistakes in Multicloud Environments",
   "url": "https://edtechmagazine.com/k12/article/2026/12/5-ways-k-12-districts-can-avoid-making-mistakes-multicloud-environments",
   "published": "2026-12-30T12:27Z",
-  "age_hours": 41,
+  "age_hours": 64,
   "summary": "It’s rare that K–12 schools set out to create a multicloud environment from day one. Rather, most arrive there over time. It might start with instructional staff using Amazon Web Services (AWS) for their workloads while security uses Microsoft Azure. Perhaps the IT team has adopted Google Cloud Platform (GCP) for its machine learning tools. Regardless of how your team arrived at multicloud, succes"
  },
  {
@@ -66,67 +86,7 @@
   "title": "When it comes to absenteeism, the work begins in summer",
   "url": "https://www.eschoolnews.com/educational-leadership/2026/12/30/when-it-comes-to-absenteeism-the-work-begins-in-summer/",
   "published": "2026-12-30T10:00Z",
-  "age_hours": 48,
+  "age_hours": 71,
   "summary": "<img width=\"498\" height=\"329\" src=\"https://www.eschoolnews.com/files/2026/05/chronic-absenteeism-summer.png\" class=\"attachment-medium-landscape size-medium-landscape wp-post-image\" alt=\"The effort required to maintain student connection to school and combat chronic absenteeism is extensive, continuous, and human-centered.\" style=\"float:left; margin:0 15px 15px 0;\" decoding=\"async\" srcset=\"https://"
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-  "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-  "published": "2026-12-30T00:02Z",
-  "age_hours": 58,
-  "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
- },
- {
-  "source": "Hugging Face Blog",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-  "url": "https://huggingface.co/blog/agentic-resource-discovery",
-  "published": "2026-12-30T00:00Z",
-  "age_hours": 58,
-  "summary": ""
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-  "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-  "published": "2026-12-29T23:23Z",
-  "age_hours": 59,
-  "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-  "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-  "published": "2026-12-29T20:15Z",
-  "age_hours": 62,
-  "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-  "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-  "published": "2026-12-29T16:05Z",
-  "age_hours": 66,
-  "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
- },
- {
-  "source": "TechCrunch AI",
-  "cat": "ai",
-  "lang": "en",
-  "title": "AI will get cheaper to use, and pricier to build, in 2027",
-  "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-  "published": "2026-12-29T15:45Z",
-  "age_hours": 66,
-  "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
  }
 ]
